@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-11-28T03:13:26.928799+00:00",
-  "total_items": 380,
+  "generated_at": "2026-11-28T22:05:32.204125+00:00",
+  "total_items": 381,
   "items": [
+    {
+      "id": "4260e1df-2fda-813b-8de6-d2f34ecfe072",
+      "title": "Boris Vujčić: Interview with Kurier",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
+      "published": "2026-11-28",
+      "summary": "",
+      "regulator": "ECB",
+      "country": "EU",
+      "type": "News",
+      "feed_url": "https://www.ecb.europa.eu/rss/press.html"
+    },
     {
       "id": "4260e1df-2fda-815f-a74e-f64daf8d6730",
       "title": "Estamos donde más nos necesitan del 1 al 5 de diciembre de 2026",
