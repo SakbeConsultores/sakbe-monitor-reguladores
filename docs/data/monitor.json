@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-01T05:36:59.595484+00:00",
-  "total_items": 355,
+  "generated_at": "2026-12-01T09:49:22.920619+00:00",
+  "total_items": 356,
   "items": [
+    {
+      "id": "4290e1df-2fda-81ba-8f9f-d2a66298a56e",
+      "title": "Piero Cipollone: Interview with The Banker",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+      "published": "2026-12-01",
+      "summary": "",
+      "regulator": "ECB",
+      "country": "EU",
+      "type": "News",
+      "feed_url": "https://www.ecb.europa.eu/rss/press.html"
+    },
     {
       "id": "4290e1df-2fda-81cd-820c-d6bd340e74ac",
       "title": "Resultados Encuesta FELABAN sobre la implementación de las Recomendaciones de Basilea en América Latina",
