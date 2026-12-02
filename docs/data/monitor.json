@@ -1,7 +1,95 @@
 {
-  "generated_at": "2026-12-02T12:59:52.192134+00:00",
-  "total_items": 365,
+  "generated_at": "2026-12-02T16:41:41.437840+00:00",
+  "total_items": 377,
   "items": [
+    {
+      "id": "42a0e1df-2fda-81a4-9daa-d5d7f59c1885",
+      "title": "Consumer Compliance: “Consumer Leasing Act” Booklet of the Comptroller’s Handbook and Rescissions",
+      "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-61.html",
+      "published": "2026-12-02",
+      "summary": "The Consumer Leasing Act booklet provides information about the Consumer Leasing Act (15 USC 1667 et seq.) and Regulation M (12 CFR 1013).",
+      "regulator": "OCC",
+      "country": "US",
+      "type": "Bulletins",
+      "feed_url": "https://www.occ.treas.gov/rss/occ_bulletins.xml"
+    },
+    {
+      "id": "42a0e1df-2fda-8166-867c-f0e6c3a757f6",
+      "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+      "published": "2026-12-02",
+      "summary": "",
+      "regulator": "ECB",
+      "country": "EU",
+      "type": "News",
+      "feed_url": "https://www.ecb.europa.eu/rss/press.html"
+    },
+    {
+      "id": "42a0e1df-2fda-81f5-b4d2-cc29034c6336",
+      "title": "Philip R. Lane: Interview with Die Zeit",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+      "published": "2026-12-02",
+      "summary": "",
+      "regulator": "ECB",
+      "country": "EU",
+      "type": "News",
+      "feed_url": "https://www.ecb.europa.eu/rss/press.html"
+    },
+    {
+      "id": "42a0e1df-2fda-81b7-b4fc-ef98c8e85111",
+      "title": "EBA response to the International Accounting Standards Board (IASB) Exposure Draft on Risk Mitigation Accounting (RMA)",
+      "url": "https://www.eba.europa.eu/sites/default/files/2026-12/3180e78b-19a3-48a1-9a68-7d102ac30f09/EBA-Letter-to-IASB-on-the-Exposure-Draft-on-Risk-Mitigation-Accounting%20%281%29.pdf",
+      "published": "2026-12-02",
+      "summary": "",
+      "regulator": "EBA",
+      "country": "EU",
+      "type": "Publications",
+      "feed_url": "https://www.eba.europa.eu/publications-and-media/publications"
+    },
+    {
+      "id": "42a0e1df-2fda-8137-8433-e63b5fe92b5c",
+      "title": "Philippine Growth Expected to Rebound in 2027-2028, Supported by Infrastructure Delivery and Easing Inflation",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/12/02/ph-growth-expected-to-rebound-in-2027-2028-supported-by-infras-delivery",
+      "published": "2026-12-02",
+      "summary": "",
+      "regulator": "World Bank",
+      "country": "Global",
+      "type": "News",
+      "feed_url": "https://www.worldbank.org/ext/en/news"
+    },
+    {
+      "id": "42a0e1df-2fda-8145-a97e-c054c344a3f8",
+      "title": "Tunisia: New Report Charts a Path to Reignite Growth and Create 1.2 Million More and Better Jobs",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/12/02/tunisia-new-report-charts-a-path-to-reignite-growth-and-create-1-2-million-more-an",
+      "published": "2026-12-02",
+      "summary": "",
+      "regulator": "World Bank",
+      "country": "Global",
+      "type": "News",
+      "feed_url": "https://www.worldbank.org/ext/en/news"
+    },
+    {
+      "id": "42a0e1df-2fda-81cc-ac7c-e17d9d2c1a12",
+      "title": "South Africa Can Strengthen Growth and Water Security Through More Reliable Water Services",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/12/02/south-africa-strengthen-growth-and-water-security-more-reliable-water-services",
+      "published": "2026-12-02",
+      "summary": "",
+      "regulator": "World Bank",
+      "country": "Global",
+      "type": "News",
+      "feed_url": "https://www.worldbank.org/ext/en/news"
+    },
+    {
+      "id": "42a0e1df-2fda-81df-9693-cf870124800c",
+      "title": "Monetary policy in a world of high debt: the role of the central bank’s balance sheet",
+      "url": "https://www.bis.org/publications/working-paper-1403-monetary-policy-world-high-debt-role-central-banks-balance-sheet",
+      "published": "2026-12-02",
+      "summary": "Public debt is large across countries, and a sizable part of it is held by leveraged financial intermediaries. Its default risk is low, but its duration risk tightens intermediaries’ leverage constraints.",
+      "regulator": "BIS",
+      "country": "Global",
+      "type": "Research",
+      "feed_url": "https://www.bis.org/doclist/bis_fsi_publs.rss"
+    },
     {
       "id": "42a0e1df-2fda-81dd-92cd-d24208cac777",
       "title": "Registro Administrativo de la Industria Automotriz de Vehículos Ligeros (RAIAVL)",
@@ -78,6 +166,39 @@
       "country": "EU",
       "type": "News",
       "feed_url": "https://eba.europa.eu/news-press/news/rss.xml"
+    },
+    {
+      "id": "42a0e1df-2fda-8189-8eb9-cf8dbe8922d1",
+      "title": "Resilience in Action: Building Safer, Greener, More Inclusive Cities",
+      "url": "https://www.worldbank.org/en/news/feature/2026/12/01/resilience-in-action-building-safer-greener-more-inclusive-cities",
+      "published": "2026-12-01",
+      "summary": "",
+      "regulator": "World Bank",
+      "country": "Global",
+      "type": "News",
+      "feed_url": "https://www.worldbank.org/ext/en/news"
+    },
+    {
+      "id": "42a0e1df-2fda-817b-8361-e29deb9d585f",
+      "title": "Road Improvements Increase Climate Resilience and Cut Logistics Costs in Cambodia",
+      "url": "https://www.worldbank.org/en/news/feature/2026/12/01/road-improvements-increase-climate-resilience-and-cut-logistics-costs-in-cambodia",
+      "published": "2026-12-01",
+      "summary": "",
+      "regulator": "World Bank",
+      "country": "Global",
+      "type": "News",
+      "feed_url": "https://www.worldbank.org/ext/en/news"
+    },
+    {
+      "id": "42a0e1df-2fda-816c-9d7f-e7ad6c76cf3e",
+      "title": "Land Restoration Uncovers Entrepreneurial Gems in Mali",
+      "url": "https://www.worldbank.org/en/news/feature/2026/12/01/land-restoration-uncovers-entrepreneurial-gems-in-mali",
+      "published": "2026-12-01",
+      "summary": "",
+      "regulator": "World Bank",
+      "country": "Global",
+      "type": "News",
+      "feed_url": "https://www.worldbank.org/ext/en/news"
     },
     {
       "id": "42a0e1df-2fda-81d3-bd34-fe0de182b913",
@@ -331,6 +452,17 @@
       "country": "EU",
       "type": "News",
       "feed_url": "https://www.ecb.europa.eu/rss/press.html"
+    },
+    {
+      "id": "42a0e1df-2fda-81ff-bb95-c47e7cb24f29",
+      "title": "Comptroller's Handbook: Consumer Leasing Act",
+      "url": "https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/consumer-leasing-act/index-consumer-leasing-act.html",
+      "published": "2026-11-30",
+      "summary": "This booklet provides information about the Consumer Leasing Act (15 USC 1667 et seq.) and Regulation M (12 CFR 1013).",
+      "regulator": "OCC",
+      "country": "US",
+      "type": "Publications",
+      "feed_url": "https://www.occ.treas.gov/rss/occ-publications.xml"
     },
     {
       "id": "4290e1df-2fda-81cd-820c-d6bd340e74ac",
