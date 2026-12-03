@@ -1,7 +1,51 @@
 {
-  "generated_at": "2026-12-03T17:08:01.533474+00:00",
-  "total_items": 387,
+  "generated_at": "2026-12-03T20:58:26.631364+00:00",
+  "total_items": 391,
   "items": [
+    {
+      "id": "42b0e1df-2fda-818a-87fd-e20901310ff2",
+      "title": "Resultados de la Subasta Sindicada de Valores Gubernamentales ASG",
+      "url": "https://www.banxico.org.mx/apps/dao-web/4/54/7/resultados-subasta-colocaci.html",
+      "published": "2026-12-03",
+      "summary": "",
+      "regulator": "Banxico",
+      "country": "MX",
+      "type": "News",
+      "feed_url": "https://www.banxico.org.mx/noticias/noticias001.html"
+    },
+    {
+      "id": "42b0e1df-2fda-81da-b074-fecba1f8a011",
+      "title": "Women Entrepreneurs are Building Nigeria's Workforce, One Job at a Time",
+      "url": "https://www.worldbank.org/en/news/feature/2026/12/03/women-entrepreneurs-are-building-nigeria-workforce-one-job-at-a-time",
+      "published": "2026-12-03",
+      "summary": "",
+      "regulator": "World Bank",
+      "country": "Global",
+      "type": "News",
+      "feed_url": "https://www.worldbank.org/ext/en/news"
+    },
+    {
+      "id": "42b0e1df-2fda-816e-ae44-e96cb4310f24",
+      "title": "Without safety, there is no development: Confronting gender-based violence in Eastern and Southern Africa",
+      "url": "https://www.worldbank.org/en/news/feature/2026/12/03/confronting-gender-based-violence-in-eastern-and-southern-africa",
+      "published": "2026-12-03",
+      "summary": "",
+      "regulator": "World Bank",
+      "country": "Global",
+      "type": "News",
+      "feed_url": "https://www.worldbank.org/ext/en/news"
+    },
+    {
+      "id": "42b0e1df-2fda-8122-913f-e46203c82402",
+      "title": "Central African Republic: World Bank Group Prepares New Partnership to Accelerate Job Creation, Strengthen Essential Services, and Improve Lives",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/12/03/central-african-republic-jobs-creation-essential-services-improve-lives",
+      "published": "2026-12-03",
+      "summary": "",
+      "regulator": "World Bank",
+      "country": "Global",
+      "type": "News",
+      "feed_url": "https://www.worldbank.org/ext/en/news"
+    },
     {
       "id": "42b0e1df-2fda-81ee-aada-e352f46df8ed",
       "title": "SBS propone medidas para una adecuada implementación del Pilar Semicontributivo en el SPP",
