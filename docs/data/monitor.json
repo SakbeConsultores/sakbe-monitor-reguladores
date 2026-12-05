@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T22:25:26.457171+00:00",
-  "total_items": 403,
+  "generated_at": "2026-12-05T02:52:00.609750+00:00",
+  "total_items": 402,
   "items": [
     {
       "id": "42c0e1df-2fda-8198-b731-f5b5a28b211b",
@@ -3664,17 +3664,6 @@
       "country": "Global",
       "type": "News",
       "feed_url": "https://www.worldbank.org/ext/en/news"
-    },
-    {
-      "id": "41a0e1df-2fda-81c7-bee8-ff2b8124bbb6",
-      "title": "The impact of monetary policy on productivity",
-      "url": "https://www.ecb.europa.eu//pub/pdf/scpops/ecb.op402.en.pdf",
-      "published": "2026-11-15",
-      "summary": "This occasional paper extends previous analyses by the WGF Expert Group on Productivity of the impact of monetary policy on productivity by exploring new interactions, particularly the influence of market power and the role of productivity in the transmission of monetary policy through the banking system. Using a consistent definition of monetary policy shocks throughout the report and several large-scale micro distribution exercises across euro area countries, our study examines the short-run procyclical effects of monetary policy shocks on productivity through investment decisions. The results reveal a positive relationship between market power and the transmission of monetary policy to productivity, highlighting the role of heterogeneous markups. Our study confirms the positive impact of expansionary monetary policy on capital reallocation but finds more nuanced results for labour reallocation. It further extends the analysis to the evolution of zombie firms, revealing opposing effects of monetary policy on their entry and exit, while also exploring the interaction between bank characteristics and productivity, though the results remain inconclusive. Overall, the findings suggest that expansionary monetary policy shocks enhance productivity by improving resource allocation. However, they also raise concerns about the potential adverse effects of current contractionary monetary policy shocks on productivity.",
-      "regulator": "ECB",
-      "country": "EU",
-      "type": "Publications",
-      "feed_url": "https://www.ecb.europa.eu/rss/pub.html"
     },
     {
       "id": "3e40e1df-2fda-8169-b639-e7f7f971ca99",
