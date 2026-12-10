@@ -1,7 +1,106 @@
 {
-  "generated_at": "2026-12-10T05:35:04.072181+00:00",
-  "total_items": 397,
+  "generated_at": "2026-12-10T09:19:09.539725+00:00",
+  "total_items": 406,
   "items": [
+    {
+      "id": "4320e1df-2fda-81c4-b656-f7930b790ac6",
+      "title": "Frank Elderson: Interview with Milano Finanza",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+      "published": "2026-12-10",
+      "summary": "",
+      "regulator": "ECB",
+      "country": "EU",
+      "type": "News",
+      "feed_url": "https://www.ecb.europa.eu/rss/press.html"
+    },
+    {
+      "id": "4320e1df-2fda-8141-bd75-f36cdaac5df9",
+      "title": "From Foundations to Transformation: Building Resilient Digital Learning Systems in Ghana",
+      "url": "https://www.worldbank.org/en/news/feature/2026/12/10/building-resilient-digital-learning-systems-in-ghana-mastercard-fdn",
+      "published": "2026-12-10",
+      "summary": "",
+      "regulator": "World Bank",
+      "country": "Global",
+      "type": "News",
+      "feed_url": "https://www.worldbank.org/ext/en/news"
+    },
+    {
+      "id": "4320e1df-2fda-8146-9488-cac7412a001c",
+      "title": "Running Dry, Moving Fast: Water Forward in the Middle East, North Africa, Afghanistan and Pakistan",
+      "url": "https://www.worldbank.org/en/news/feature/2026/12/09/running-dry-moving-fast-water-in-the-middle-east-north-africa-afghanistan-pakistan",
+      "published": "2026-12-09",
+      "summary": "",
+      "regulator": "World Bank",
+      "country": "Global",
+      "type": "News",
+      "feed_url": "https://www.worldbank.org/ext/en/news"
+    },
+    {
+      "id": "4320e1df-2fda-817c-903e-ea2d8a03de08",
+      "title": "From New Laws to Real Protection: Botswana's Path to Ending Violence against Women",
+      "url": "https://www.worldbank.org/en/news/feature/2026/12/09/from-new-laws-to-real-protection-botswana-path-to-ending-violence-against-women",
+      "published": "2026-12-09",
+      "summary": "",
+      "regulator": "World Bank",
+      "country": "Global",
+      "type": "News",
+      "feed_url": "https://www.worldbank.org/ext/en/news"
+    },
+    {
+      "id": "4320e1df-2fda-818d-a75a-cadf30c029c8",
+      "title": "Q&A with World Bank Group’s Arturo Herrera and Monica Kirya on How Corruption Hurts Development",
+      "url": "https://www.worldbank.org/en/news/feature/2026/12/09/q-a-with-world-bank-group-s-arturo-herrera-and-monica-kirya-on-how-corruption-hurt",
+      "published": "2026-12-09",
+      "summary": "",
+      "regulator": "World Bank",
+      "country": "Global",
+      "type": "News",
+      "feed_url": "https://www.worldbank.org/ext/en/news"
+    },
+    {
+      "id": "4320e1df-2fda-81fc-92cf-c8d0635d8715",
+      "title": "World Bank Group and Partners Mobilize New Investments to Expand Water Security and Support Jobs",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/12/09/world-bank-group-and-partners-mobilize-investments-expand-water-security-and-jobs",
+      "published": "2026-12-09",
+      "summary": "",
+      "regulator": "World Bank",
+      "country": "Global",
+      "type": "News",
+      "feed_url": "https://www.worldbank.org/ext/en/news"
+    },
+    {
+      "id": "4320e1df-2fda-8177-a445-c402e3880580",
+      "title": "Viet Nam Set for Fastest Growth in Three Decades, Stronger Domestic Growth Engines Key to High-Income Future: WB",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/12/09/viet-nam-set-for-fastest-growth-in-three-decades-wb",
+      "published": "2026-12-09",
+      "summary": "",
+      "regulator": "World Bank",
+      "country": "Global",
+      "type": "News",
+      "feed_url": "https://www.worldbank.org/ext/en/news"
+    },
+    {
+      "id": "4320e1df-2fda-8117-9a28-c421e1165c3d",
+      "title": "As Growth Slows, Stronger Productivity Key to Better Jobs in Cambodia",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/12/09/as-growth-slows-stronger-productivity-key-to-better-jobs-in-cambodia",
+      "published": "2026-12-09",
+      "summary": "",
+      "regulator": "World Bank",
+      "country": "Global",
+      "type": "News",
+      "feed_url": "https://www.worldbank.org/ext/en/news"
+    },
+    {
+      "id": "4320e1df-2fda-812d-aab1-e0060c9d820c",
+      "title": "World Bank to Help Montenegro Improve Water Services and Strengthen Water Security",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/12/09/world-bank-to-help-montenegro-improve-water-services-and-strengthen-water-security",
+      "published": "2026-12-09",
+      "summary": "",
+      "regulator": "World Bank",
+      "country": "Global",
+      "type": "News",
+      "feed_url": "https://www.worldbank.org/ext/en/news"
+    },
     {
       "id": "4320e1df-2fda-81ad-bbce-dc8c8e1d883d",
       "title": "Equipos de cumplimiento de las entidades vigiladas participaron en el Primer Encuentro Técnico de Análisis Estratégico para la prevención del LA/FT",
