@@ -1,7 +1,161 @@
 {
-  "generated_at": "2026-12-10T09:19:09.539725+00:00",
-  "total_items": 406,
+  "generated_at": "2026-12-11T07:32:04.023821+00:00",
+  "total_items": 420,
   "items": [
+    {
+      "id": "4330e1df-2fda-8126-b430-dc756efa5c2e",
+      "title": "Better Public Spending Can Boost Armenian Farmers’ Productivity and Incomes",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/12/11/better-public-spending-can-boost-armenian-farmers-productivity-and-incomes",
+      "published": "2026-12-11",
+      "summary": "",
+      "regulator": "World Bank",
+      "country": "Global",
+      "type": "News",
+      "feed_url": "https://www.worldbank.org/ext/en/news"
+    },
+    {
+      "id": "4330e1df-2fda-8151-ae47-d781b30a0bf7",
+      "title": "Reporte sobre las economías regionales, julio-septiembre 2026 (video)",
+      "url": "https://www.banxico.org.mx/publicaciones-y-prensa/reportes-sobre-las-economias-regionales/videos/reporte-economias-regionale00030.html",
+      "published": "2026-12-10",
+      "summary": "",
+      "regulator": "Banxico",
+      "country": "MX",
+      "type": "News",
+      "feed_url": "https://www.banxico.org.mx/noticias/noticias001.html"
+    },
+    {
+      "id": "4330e1df-2fda-81a7-bea6-de023f79f856",
+      "title": "Encuesta Anual de Transportes (EAT). Serie 2018",
+      "url": "https://www.inegi.org.mx/app/saladeprensa/noticia/11505",
+      "published": "2026-12-10",
+      "summary": "En 2025, los ingresos de los servicios relacionados con el transporte crecieron 13.8% a tasa anual",
+      "regulator": "INEGI",
+      "country": "MX",
+      "type": "News",
+      "feed_url": "https://www.inegi.org.mx/rss/noticias/xmlfeeds?p=2,1"
+    },
+    {
+      "id": "4330e1df-2fda-8100-b87c-c6597fae4080",
+      "title": "Cuenta Satélite del Sector Salud de México. Año base 2018",
+      "url": "https://www.inegi.org.mx/app/saladeprensa/noticia/11504",
+      "published": "2026-12-10",
+      "summary": "En 2025, el PIB del sector Salud en México alcanzó un monto de poco más de 1.9 billones de pesos",
+      "regulator": "INEGI",
+      "country": "MX",
+      "type": "News",
+      "feed_url": "https://www.inegi.org.mx/rss/noticias/xmlfeeds?p=2,1"
+    },
+    {
+      "id": "4330e1df-2fda-8117-8421-f102e3dc4c71",
+      "title": "Indicador Mensual de la Actividad Industrial por Entidad Federativa (IMAIEF). Año base 2018",
+      "url": "https://www.inegi.org.mx/app/saladeprensa/noticia/11507",
+      "published": "2026-12-10",
+      "summary": "Aumentó la actividad industrial a tasa mensual en San Luis Potosí (4.5 %), Ciudad de México (4.2 %) y Coahuila y Puebla (2.9 %), en agosto de 2026",
+      "regulator": "INEGI",
+      "country": "MX",
+      "type": "News",
+      "feed_url": "https://www.inegi.org.mx/rss/noticias/xmlfeeds?p=2,1"
+    },
+    {
+      "id": "4330e1df-2fda-8104-9f78-c57b2020ee5c",
+      "title": "Índice de Productividad Laboral y Costo Unitario de la Mano de Obra. Serie 2018",
+      "url": "https://www.inegi.org.mx/app/saladeprensa/noticia/11506",
+      "published": "2026-12-10",
+      "summary": "Aumentó 0.8% el Índice Global de Productividad Laboral de la Economía, en el periodo julio-septiembre de 2026, a tasa trimestral",
+      "regulator": "INEGI",
+      "country": "MX",
+      "type": "News",
+      "feed_url": "https://www.inegi.org.mx/rss/noticias/xmlfeeds?p=2,1"
+    },
+    {
+      "id": "4330e1df-2fda-817c-a333-f9ae062a7b9a",
+      "title": "Regulatory Capital Rule: Regulatory Capital, Standardized Approach, Expanded Risk-based Approach, Market Risk, and Credit Valuation Adjustment Risk Requirements",
+      "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-63.html",
+      "published": "2026-12-10",
+      "summary": "On December 10, 2026, the Office of the Comptroller of the Currency (OCC), the Board of Governors of the Federal Reserve System, and the Federal Deposit Insurance Corporation (collectively, the agencies) issued a final rule to revise the risk-based capital requirements for banking organizations subject to the regulatory capital rule. The final rule consolidates two separate notices of proposed rulemaking that the agencies published in the Federal Register on March 27, 2026, with certain changes.",
+      "regulator": "OCC",
+      "country": "US",
+      "type": "Bulletins",
+      "feed_url": "https://www.occ.treas.gov/rss/occ_bulletins.xml"
+    },
+    {
+      "id": "4330e1df-2fda-81d0-996e-cee93ab49164",
+      "title": "Agencies Issue Final Rules to Modernize the Regulatory Capital Framework and Maintain the Strength of the Banking System",
+      "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-ia-2026-112.html",
+      "published": "2026-12-10",
+      "summary": "The federal bank regulatory agencies today finalized a rule to modernize the regulatory capital framework for banks of all sizes. The rule streamlines capital requirements and better aligns them with risk while maintaining the safety and soundness of the banking system. The rule is generally similar to proposals issued in March, with several changes largely aimed at increasing the rule's risk sensitivity.",
+      "regulator": "OCC",
+      "country": "US",
+      "type": "News",
+      "feed_url": "https://www.occ.treas.gov/rss/occ_news.xml"
+    },
+    {
+      "id": "4330e1df-2fda-81eb-bf4a-e2de72c0ea80",
+      "title": "Comptroller Gould Statement on Modernizing the Regulatory Capital Framework",
+      "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-113.html",
+      "published": "2026-12-10",
+      "summary": "Comptroller Gould Statement on Modernizing the Regulatory Capital Framework WASHINGTON - Comptroller of the Currency Jonathan V. Gould issued the following statement today regarding the final rule to modernize the regulatory capital framework for banking organizations of all sizes.",
+      "regulator": "OCC",
+      "country": "US",
+      "type": "News",
+      "feed_url": "https://www.occ.treas.gov/rss/occ_news.xml"
+    },
+    {
+      "id": "4330e1df-2fda-81ed-8372-d6a562f6c4a4",
+      "title": "Comptroller Gould Issues Statement at Financial Stability Oversight Council Meeting",
+      "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-114.html",
+      "published": "2026-12-10",
+      "summary": "Comptroller of the Currency Jonathan V. Gould issued the following statement today at the Financial Stability Oversight Council (FSOC) meeting about nonbank designations.",
+      "regulator": "OCC",
+      "country": "US",
+      "type": "News",
+      "feed_url": "https://www.occ.treas.gov/rss/occ_news.xml"
+    },
+    {
+      "id": "4330e1df-2fda-81fa-a637-faf64adebe41",
+      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+      "published": "2026-12-10",
+      "summary": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "regulator": "FRB",
+      "country": "US",
+      "type": "News",
+      "feed_url": "https://www.federalreserve.gov/feeds/press_all.xml"
+    },
+    {
+      "id": "4330e1df-2fda-8119-a6c6-f65d918455af",
+      "title": "Scaling What Works: How Chile Is Building a Higher-Value Seaweed Industry and Creating Jobs",
+      "url": "https://www.worldbank.org/en/news/feature/2026/12/10/scaling-what-works-how-chile-is-building-a-higher-value-seaweed-industry-and-creat",
+      "published": "2026-12-10",
+      "summary": "",
+      "regulator": "World Bank",
+      "country": "Global",
+      "type": "News",
+      "feed_url": "https://www.worldbank.org/ext/en/news"
+    },
+    {
+      "id": "4330e1df-2fda-8137-819a-d46dcd0236ab",
+      "title": "Expanding Pathways to Learning: Building an Inclusive and Flexible Education System in Senegal",
+      "url": "https://www.worldbank.org/en/news/feature/2026/12/10/expanding-learning-pathways-inclusive-education-in-senegal-mastercard-fdn",
+      "published": "2026-12-10",
+      "summary": "",
+      "regulator": "World Bank",
+      "country": "Global",
+      "type": "News",
+      "feed_url": "https://www.worldbank.org/ext/en/news"
+    },
+    {
+      "id": "4330e1df-2fda-8159-9a33-e074651c3e7b",
+      "title": "Towards More Resilient Social Protection in Haiti",
+      "url": "https://www.worldbank.org/en/news/feature/2026/12/10/towards-more-resilient-social-protection-in-haiti",
+      "published": "2026-12-10",
+      "summary": "",
+      "regulator": "World Bank",
+      "country": "Global",
+      "type": "News",
+      "feed_url": "https://www.worldbank.org/ext/en/news"
+    },
     {
       "id": "4320e1df-2fda-81c4-b656-f7930b790ac6",
       "title": "Frank Elderson: Interview with Milano Finanza",
