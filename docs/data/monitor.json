@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-12T10:57:25.576516+00:00",
-  "total_items": 446,
+  "generated_at": "2026-12-13T05:53:55.577939+00:00",
+  "total_items": 437,
   "items": [
+    {
+      "id": "4350e1df-2fda-8115-89d2-dc578c5408cf",
+      "title": "SBS declara la intervención de la Coopac El Dorado Ltda.",
+      "url": "https://www.sbs.gob.pe/noticia/detallenoticia?IdNoticia=4048",
+      "published": "2026-12-12",
+      "summary": "",
+      "regulator": "SBS Perú",
+      "country": "PE",
+      "type": "News",
+      "feed_url": "https://www.sbs.gob.pe/notadeprensa"
+    },
+    {
+      "id": "4350e1df-2fda-81f1-aa2b-e316ca17553e",
+      "title": "SBS flexibiliza normativa para facilitar adecuación regulatoria de las Coopac ante el impacto del Fenómeno de El Niño",
+      "url": "https://www.sbs.gob.pe/noticia/detallenoticia?IdNoticia=4049",
+      "published": "2026-12-12",
+      "summary": "Se otorgan plazos razonables que permitan a estas entidades continuar avanzando progresivamente en el cumplimiento de las exigencias establecidas en s",
+      "regulator": "SBS Perú",
+      "country": "PE",
+      "type": "News",
+      "feed_url": "https://www.sbs.gob.pe/notadeprensa"
+    },
     {
       "id": "4340e1df-2fda-815a-9be9-d017f429dd11",
       "title": "Ten Countries Announce New Compacts to Strengthen Health Systems",
@@ -4027,127 +4049,6 @@
       "country": "Global",
       "type": "Research",
       "feed_url": "https://www.bis.org/doclist/bis_fsi_publs.rss"
-    },
-    {
-      "id": "4220e1df-2fda-8173-b8bf-eee1c84e34a6",
-      "title": "Los bonos soberanos de América Latina",
-      "url": "https://felaban.com/los-bonos-soberanos-de-america-latina-7/",
-      "published": "2026-11-23",
-      "summary": "Los ajustes fiscales de Brasil y Colombia centran la atención de los analistas de los mercados financieros internacionales. En Brasil existe resistencia de la bancada de gobierno para aprobar una norma en el parlamento que lleva al ahorro y recorte de gasto público por un monto de 50 mil millones de reales. El partido de gobierno propone una norma que grave las ganancias y los dividendos. Estas propuestas han generado rechazo de los mercados, con la consecuente reducción de los precios financieros y debilitamiento del real. En Colombia la discusión fiscal centra en un paquete legal con diversidad de medidas que busca aumentar los impuestos (54% de las medidas), recortar el gasto público (35%) y aprovechar el mayor recaudo de",
-      "regulator": "FELABAN",
-      "country": "LatAm Regional",
-      "type": "News",
-      "feed_url": "https://felaban.com/noticias/"
-    },
-    {
-      "id": "4220e1df-2fda-8198-abcd-f734bbb81d38",
-      "title": "Producto Interno Bruto Trimestral (PIBT). Año base 2018",
-      "url": "https://www.inegi.org.mx/app/saladeprensa/noticia/11362",
-      "published": "2026-11-23",
-      "summary": "Alcanzó el PIB nominal 38.409 billones de pesos corrientes en el tercer trimestre de 2026",
-      "regulator": "INEGI",
-      "country": "MX",
-      "type": "News",
-      "feed_url": "https://www.inegi.org.mx/rss/noticias/xmlfeeds?p=2,1"
-    },
-    {
-      "id": "4220e1df-2fda-81a1-8316-f98b8966ae2c",
-      "title": "Producto Interno Bruto Trimestral (PIBT). Año base 2018",
-      "url": "https://www.inegi.org.mx/app/saladeprensa/noticia/11361",
-      "published": "2026-11-23",
-      "summary": "Aumentó el PIB 0.9 % a tasa trimestral en el tercer trimestre de 2026, en términos reales",
-      "regulator": "INEGI",
-      "country": "MX",
-      "type": "News",
-      "feed_url": "https://www.inegi.org.mx/rss/noticias/xmlfeeds?p=2,1"
-    },
-    {
-      "id": "4220e1df-2fda-8199-b8a0-fb5762cb820e",
-      "title": "Indicador Global de la Actividad Económica (IGAE). Año base 2018",
-      "url": "https://www.inegi.org.mx/app/saladeprensa/noticia/11360",
-      "published": "2026-11-23",
-      "summary": "Disminuyó 0.7% el IGAE a tasa mensual y aumentó 3.0% a tasa anual, en septiembre de 2026",
-      "regulator": "INEGI",
-      "country": "MX",
-      "type": "News",
-      "feed_url": "https://www.inegi.org.mx/rss/noticias/xmlfeeds?p=2,1"
-    },
-    {
-      "id": "4220e1df-2fda-818e-b64e-ce26fcbf822b",
-      "title": "Estadísticas a propósito de...",
-      "url": "https://www.inegi.org.mx/app/saladeprensa/noticia/11399",
-      "published": "2026-11-23",
-      "summary": "En 2025 se registraron 3 338 defunciones de mujeres por homicidio en México",
-      "regulator": "INEGI",
-      "country": "MX",
-      "type": "Statistical Releases",
-      "feed_url": "https://www.inegi.org.mx/rss/noticias/xmlfeeds?p=2,3"
-    },
-    {
-      "id": "4220e1df-2fda-816e-9c9d-f2d809f9d142",
-      "title": "FEDS Paper: Where's The Bank? Banking Access in the Era of Branch Consolidation(Revised)",
-      "url": "https://www.federalreserve.gov/econres/feds/wheres-the-bank-banking-access-in-the-era-of-branch-consolidation.htm",
-      "published": "2026-11-23",
-      "summary": "Robert M. Adams and Shane M. Sherlund The number of U.S. bank branches fell more than 19 log points between 2014 and 2024, prompting concerns about eroding access to banking services. We study this contraction using a free-entry, two-dimensional spatial competition model in the tradition of L&ouml;sch and Hotelling. The model predicts that equilibrium branch density scales linearly with local customer density and that the elasticity of mean nearest-branch distance with respect to the number of branches is -1/2 . Using branch locations and census-block-level data on households and employment, we estimate elasticities between -0.37 and -0.52. These lie near the two-dimensional prediction and reject the -1 implied by one-dimensional models. Differences in branch access across demographic groups are economically small, and they did not widen over the decade. The branch contraction is consistent with the equilibrium response of a competitive spatial system to an industry-wide profitability shock, rather than a localized withdrawal of service.",
-      "regulator": "FRB",
-      "country": "US",
-      "type": "Papers",
-      "feed_url": "https://www.federalreserve.gov/feeds/working_papers.xml"
-    },
-    {
-      "id": "4220e1df-2fda-8197-a859-fcd42099aa31",
-      "title": "FEDS Paper: The Welfare Effects of Bank Liquidity and Capital Requirements(Revised)",
-      "url": "https://www.federalreserve.gov/econres/feds/the-welfare-effects-of-bank-liquidity-and-capital-requirements.htm",
-      "published": "2026-11-23",
-      "summary": "Skander J. Van den Heuvel and Sergio Villalvazo The stringency of bank liquidity and capital requirements should depend on their social costs and benefits. Equilibrium asset returns yield two simple formulas that express the welfare cost of each requirement as a function of observable variables only. Based on U.S. data, the welfare cost of a 10% liquidity requirement is equivalent to a permanent loss in consumption of about 0.02%, a modest impact. Even using conservative measurements, the cost of a similarly sized increase in the capital requirement is roughly tenfold. Still, optimal policy relies on both requirements to mitigate moral hazard from deposit insurance and is close to Basel III levels.",
-      "regulator": "FRB",
-      "country": "US",
-      "type": "Papers",
-      "feed_url": "https://www.federalreserve.gov/feeds/working_papers.xml"
-    },
-    {
-      "id": "4220e1df-2fda-81fe-9dbe-c7a25eece050",
-      "title": "The geography of financial frictions",
-      "url": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3312~6f0e0bfceb.en.pdf",
-      "published": "2026-11-23",
-      "summary": "This paper studies the aggregate implications of the geography of financial frictions faced by firms in Europe. Using proprietary data from the European Central Bank’s Survey on the Access to Finance of Enterprises, we document substantial regional heterogeneity in the access to external finance, which is persistent over time and matters for monetary policy: high-friction countries are less responsive to monetary shocks. We formalize these findings in a tractable New Keynesian model of a monetary union with 22 countries that are heterogeneous in financial frictions (loan recovery rate), productivity, and size. High-friction countries respond less to monetary shocks because firms face a steeper marginal cost curve and a lower capital elasticity. This result is robust to firm heterogeneity with endogenous default, liquidity constraints, and capital mobility. Financial frictions shape the output-inflation trade-off across space: in high-friction countries the same output gain costs more inflation. Convergence experiments show that financial integration in the spirit of a European Savings and Investments Union trades off the effectiveness of monetary policy against financial stability.",
-      "regulator": "ECB",
-      "country": "EU",
-      "type": "Publications",
-      "feed_url": "https://www.ecb.europa.eu/rss/pub.html"
-    },
-    {
-      "id": "4220e1df-2fda-8181-bb48-e8ee6710b55a",
-      "title": "ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
-      "published": "2026-11-23",
-      "summary": "",
-      "regulator": "ECB",
-      "country": "EU",
-      "type": "News",
-      "feed_url": "https://www.ecb.europa.eu/rss/press.html"
-    },
-    {
-      "id": "4220e1df-2fda-813e-aeab-fbd432707e96",
-      "title": "Philip R. Lane: Climate change and monetary policy",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261123~b5816801a0.en.pdf",
-      "published": "2026-11-23",
-      "summary": "",
-      "regulator": "ECB",
-      "country": "EU",
-      "type": "News",
-      "feed_url": "https://www.ecb.europa.eu/rss/press.html"
-    },
-    {
-      "id": "4220e1df-2fda-813a-969b-d2d6a92d53d2",
-      "title": "Joint DORA Overight event updated programme",
-      "url": "https://www.eba.europa.eu/sites/default/files/2026-11/e467e123-a684-44f2-8aae-49cdc944a82d/Programme_updated%2023112026.pdf",
-      "published": "2026-11-23",
-      "summary": "",
-      "regulator": "EBA",
-      "country": "EU",
-      "type": "Publications",
-      "feed_url": "https://www.eba.europa.eu/publications-and-media/publications"
     },
     {
       "id": "3e40e1df-2fda-8169-b639-e7f7f971ca99",
