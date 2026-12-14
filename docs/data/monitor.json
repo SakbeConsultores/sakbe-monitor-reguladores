@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-14T05:31:10.931616+00:00",
-  "total_items": 419,
+  "generated_at": "2026-12-14T09:27:54.926672+00:00",
+  "total_items": 420,
   "items": [
+    {
+      "id": "4360e1df-2fda-8129-8923-fb21f67429c9",
+      "title": "Statement on the use of existing ECAI mappings for credit assessments excluding implicit government support",
+      "url": "https://www.eba.europa.eu/sites/default/files/2026-12/e3c0b49b-bd9a-439f-8d0a-d0f466d83db7/EBA%20statement%20on%20ECAI%20mapping%20xgs%20ratings.pdf",
+      "published": "2026-12-14",
+      "summary": "",
+      "regulator": "EBA",
+      "country": "EU",
+      "type": "Publications",
+      "feed_url": "https://www.eba.europa.eu/publications-and-media/publications"
+    },
     {
       "id": "4360e1df-2fda-8107-a648-f545ec7c758b",
       "title": "From Factory Floors to the Care Economy: How ASSET Is Rethinking Skills for Jobs in Bangladesh",
