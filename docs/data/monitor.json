@@ -1,7 +1,62 @@
 {
-  "generated_at": "2026-12-15T11:55:48.782343+00:00",
-  "total_items": 387,
+  "generated_at": "2026-12-15T15:22:06.848944+00:00",
+  "total_items": 392,
   "items": [
+    {
+      "id": "4370e1df-2fda-8195-bb05-d1d25e862586",
+      "title": "Los bonos soberanos en América Latina",
+      "url": "https://felaban.com/los-bonos-soberanos-en-america-latina-7/",
+      "published": "2026-12-15",
+      "summary": "En medio de un encarecimiento de los costos de financiación soberana y un endurecimiento de la política monetaria, en especial, en los países industrializados, algunos elementos internos destacan a la hora de ver la situación de América Latina. En México el Fondo Monetario Internacional recomienda situar la deuda pública en una trayectoria “descendente” para promover el crecimiento y estabilizar la deuda de cara a la siguiente década. En Brasil, se discute un segundo paquete fiscal que promueve impuestos a empresas digitales y pondría límites al gasto público. Este es el segundo paquete liderado por el ejecutivo desde que se materializó su reelección. En Colombia, se viene discutiendo una ley de rescate fiscal que incluye aumentos de impuestos y contribuciones y",
+      "regulator": "FELABAN",
+      "country": "LatAm Regional",
+      "type": "News",
+      "feed_url": "https://felaban.com/noticias/"
+    },
+    {
+      "id": "4370e1df-2fda-8151-a796-eb9e30da763e",
+      "title": "Red Nacional de Caminos (RNC)",
+      "url": "https://www.inegi.org.mx/app/saladeprensa/noticia/11514",
+      "published": "2026-12-15",
+      "summary": "La Red Nacional de Caminos (RNC) aumentó 94 618 km en relación con 2025; el incremento se centró en las vialidades urbanas",
+      "regulator": "INEGI",
+      "country": "MX",
+      "type": "News",
+      "feed_url": "https://www.inegi.org.mx/rss/noticias/xmlfeeds?p=2,1"
+    },
+    {
+      "id": "4370e1df-2fda-811f-8b80-c92025a15973",
+      "title": "Disclosure of market risk (Annex XXX).DOCX",
+      "url": "https://www.eba.europa.eu/sites/default/files/2026-12/66914a6a-2cea-4c26-93bc-00303242e6c2/Disclosure%20of%20market%20risk%20%28Annex%20XXX%29.DOCX",
+      "published": "2026-12-15",
+      "summary": "",
+      "regulator": "EBA",
+      "country": "EU",
+      "type": "Publications",
+      "feed_url": "https://www.eba.europa.eu/publications-and-media/publications"
+    },
+    {
+      "id": "4370e1df-2fda-81fe-96e2-d08dcdea9c39",
+      "title": "Disclosure of market risk (Annex XXIX).xlsx",
+      "url": "https://www.eba.europa.eu/sites/default/files/2026-12/c035fda1-3388-4103-ab92-18211ef65c18/Disclosure%20of%20market%20risk%20%28Annex%20XXIX%29.xlsx",
+      "published": "2026-12-15",
+      "summary": "",
+      "regulator": "EBA",
+      "country": "EU",
+      "type": "Publications",
+      "feed_url": "https://www.eba.europa.eu/publications-and-media/publications"
+    },
+    {
+      "id": "4370e1df-2fda-81c5-bd82-d0d973683a38",
+      "title": "Inflation, households, and central banks around the world",
+      "url": "https://www.bis.org/publications/working-paper-1407-inflation-households-and-central-banks-around-world",
+      "published": "2026-12-15",
+      "summary": "Which facts about households’ inflation expectations are universal across countries and demographic groups? Using homogeneous survey data from 32,000 respondents in 32 countries, we find substantial heterogeneity in inflation perceptions and expectations: older, male, and economically literate respondents report lower values, while unemployed and impatient respondents higher values.",
+      "regulator": "BIS",
+      "country": "Global",
+      "type": "Research",
+      "feed_url": "https://www.bis.org/doclist/bis_fsi_publs.rss"
+    },
     {
       "id": "4370e1df-2fda-81b6-a1ca-fb0936b9cb97",
       "title": "EBA BS 2026 601 rev. 1 (Final Minutes of Ad hoc BoS conference call on 21 July 2026 - session 2).pdf",
