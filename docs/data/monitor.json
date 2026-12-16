@@ -1,7 +1,139 @@
 {
-  "generated_at": "2026-12-16T09:31:10.081628+00:00",
-  "total_items": 346,
+  "generated_at": "2026-12-16T22:34:01.647244+00:00",
+  "total_items": 358,
   "items": [
+    {
+      "id": "4380e1df-2fda-81b7-8218-d5c57eabcd75",
+      "title": "XII Reporte de Inclusión Financiera de FELABAN:",
+      "url": "https://felaban.com/xii-reporte-de-inclusion-financiera-de-felaban/",
+      "published": "2026-12-16",
+      "summary": "1.         Editorial A pasos agigantados, y con un firme avance, la tecnología ha venido modificando los negocios asociados a los servicios financieros. Tal y como lo propuso en 2014 el informe de desarrollo del Banco Mundial, la inclusión financiera se aferra a la promesa tecnológica. Hoy, 12 años después, muchos avances que permiten ver que dicha predicción parece abrirse camino. En esta edición del XII reporte de inclusión financiera de FELABAN, vemos la confluencia de temas que, de una manera u otra, afectan la inclusión financiera. Y, en general, esa afectación parece ser positiva. Sistemas de Pago Rápido (FPS por sus siglas en inglés) en evolución veloz, con aires de convergencia transfronteriza, y con modelos de mercados emergentes que ofrecen",
+      "regulator": "FELABAN",
+      "country": "LatAm Regional",
+      "type": "News",
+      "feed_url": "https://felaban.com/noticias/"
+    },
+    {
+      "id": "4380e1df-2fda-819f-bf6e-f7b7c5eb0b46",
+      "title": "Expertos de Perú e Israel destacan la coordinación interinstitucional como clave para recuperar activos del lavado de activos",
+      "url": "https://www.sbs.gob.pe/noticia/detallenoticia?IdNoticia=4051",
+      "published": "2026-12-16",
+      "summary": "",
+      "regulator": "SBS Perú",
+      "country": "PE",
+      "type": "News",
+      "feed_url": "https://www.sbs.gob.pe/notadeprensa"
+    },
+    {
+      "id": "4380e1df-2fda-819c-91dd-fc95dfc3acd7",
+      "title": "Censo Nacional de Derechos Humanos Federal (CNDHF) 2026",
+      "url": "https://www.inegi.org.mx/app/saladeprensa/noticia/11517",
+      "published": "2026-12-16",
+      "summary": "Los organismos de derechos humanos brindaron más de 461 mil servicios de atención inmediata y complementarios, 21.6% más que en 2024",
+      "regulator": "INEGI",
+      "country": "MX",
+      "type": "News",
+      "feed_url": "https://www.inegi.org.mx/rss/noticias/xmlfeeds?p=2,1"
+    },
+    {
+      "id": "4380e1df-2fda-8191-9711-e2baa597abb8",
+      "title": "Censo Nacional de Derechos Humanos Estatal (CNDHE) 2026",
+      "url": "https://www.inegi.org.mx/app/saladeprensa/noticia/11518",
+      "published": "2026-12-16",
+      "summary": "Los organismos de derechos humanos brindaron más de 461 mil servicios de atención inmediata y complementarios, 21.6% más que en 2024",
+      "regulator": "INEGI",
+      "country": "MX",
+      "type": "News",
+      "feed_url": "https://www.inegi.org.mx/rss/noticias/xmlfeeds?p=2,1"
+    },
+    {
+      "id": "4380e1df-2fda-81c9-91da-d34be631a45c",
+      "title": "Indicador Oportuno del Consumo Privado (IOCP)",
+      "url": "https://www.inegi.org.mx/app/saladeprensa/noticia/11516",
+      "published": "2026-12-16",
+      "summary": "El IOCP anticipa un incremento anual de 1.3% del consumo privado para octubre y de 2.1% para noviembre de 2026",
+      "regulator": "INEGI",
+      "country": "MX",
+      "type": "News",
+      "feed_url": "https://www.inegi.org.mx/rss/noticias/xmlfeeds?p=2,1"
+    },
+    {
+      "id": "4380e1df-2fda-8138-a087-d71412cdd475",
+      "title": "Encuesta Mensual de la Industria Manufacturera (EMIM). Serie 2018",
+      "url": "https://www.inegi.org.mx/app/saladeprensa/noticia/11515",
+      "published": "2026-12-16",
+      "summary": "Aumentó 2.3% el volumen de la producción manufacturera en octubre de 2026, a tasa mensual",
+      "regulator": "INEGI",
+      "country": "MX",
+      "type": "News",
+      "feed_url": "https://www.inegi.org.mx/rss/noticias/xmlfeeds?p=2,1"
+    },
+    {
+      "id": "4380e1df-2fda-812b-9655-cf5c3a3b5e41",
+      "title": "FEDS Paper: Emergency Lending and Moral Hazard",
+      "url": "https://www.federalreserve.gov/econres/feds/emergency-lending-and-moral-hazard.htm",
+      "published": "2026-12-16",
+      "summary": "John Kandrac and Bernd Schlusche Central banks have increasingly addressed potential and emerging financial crises by establishing emergency lending facilities. Although these facilities can be justified if they interrupt negative feedback loops that cause economic losses, concomitant moral hazard issues can have destabilizing effects that increase the likelihood and severity of future crises. This paper examines moral hazard effects of the Federal Reserve&#8217;s Bank Term Funding Program (BTFP), established during the March 2023 banking turmoil. Comparing banks with more and less access to the BTFP using instrumental variables for causal inference, we find that banks with greater BTFP access were less likely to diversify funding sources or strengthen liquidity resilience as policymakers encouraged because they did not amass liquid asset buffers compared to other banks. Banks relying more on the BTFP also showed less lender-of-last-resort contingency preparedness, as these banks were relatively less likely to boost discount window collateral pledges and conduct borrowing tests in the period after the 2023 crisis. Our results indicate moral hazard consequences of emergency lending and highlight the importance of strong crisis-prevention tools like standing backstop facilities and microprudential standards.",
+      "regulator": "FRB",
+      "country": "US",
+      "type": "Papers",
+      "feed_url": "https://www.federalreserve.gov/feeds/working_papers.xml"
+    },
+    {
+      "id": "4380e1df-2fda-8135-b333-db8c983d9cdc",
+      "title": "Report on integrated coordination across EU public authorities",
+      "url": "https://www.eba.europa.eu/sites/default/files/2026-12/f5852ee0-0220-4791-a41c-b055da8b76b9/Report%20on%20integrated%20coordination%20across%20EU%20public%20authorities.pdf",
+      "published": "2026-12-16",
+      "summary": "",
+      "regulator": "EBA",
+      "country": "EU",
+      "type": "Publications",
+      "feed_url": "https://www.eba.europa.eu/publications-and-media/publications"
+    },
+    {
+      "id": "4380e1df-2fda-819c-994a-c664eaf8e1ce",
+      "title": "2026 12 15 PMR Francois-Louis Michaud",
+      "url": "https://www.eba.europa.eu/sites/default/files/2026-12/ee6fa8af-9d4a-4cc1-a21a-11ab5852d413/2026%2012%2015%20PMR%20Francois-Louis%20Michaud%20%281%29.pdf",
+      "published": "2026-12-16",
+      "summary": "",
+      "regulator": "EBA",
+      "country": "EU",
+      "type": "Publications",
+      "feed_url": "https://www.eba.europa.eu/publications-and-media/publications"
+    },
+    {
+      "id": "4380e1df-2fda-8143-bc8e-ff6120de887e",
+      "title": "The EBA proposes targeted enhancements to strengthen the efficiency of EU authorities’ cooperation and public action",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-proposes-targeted-enhancements-strengthen-efficiency-eu-authorities-cooperation-and-public",
+      "published": "2026-12-16",
+      "summary": "As part of its simplification and efficiency programme, the European Banking Authority (EBA) today published a review of cooperation between microprudential, macroprudential and resolution authorities, together with targeted non-bureaucratic proposals to enhance it. This would support a more holistic approach to public sector action and improve its efficiency across the 27 EU Member States.",
+      "regulator": "EBA",
+      "country": "EU",
+      "type": "News",
+      "feed_url": "https://eba.europa.eu/news-press/news/rss.xml"
+    },
+    {
+      "id": "4380e1df-2fda-8168-89a3-d849674d7b61",
+      "title": "EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation",
+      "published": "2026-12-16",
+      "summary": "The three European Supervisory Authorities (ESAs) today published their annual list of critical ICT third-party service providers (CTPPs) as required by the Digital Operational Resilience Act (DORA).",
+      "regulator": "EBA",
+      "country": "EU",
+      "type": "News",
+      "feed_url": "https://eba.europa.eu/news-press/news/rss.xml"
+    },
+    {
+      "id": "4380e1df-2fda-8172-8f16-e959b0289504",
+      "title": "Who is funding the AI build-out and who bears the risk?",
+      "url": "https://www.bis.org/publications/bulletin-143-who-funding-ai-build-out-and-who-bears-risk",
+      "published": "2026-12-16",
+      "summary": "AI debt is widely dispersed: banks and private credit funds hold an estimated 30%, insurers 18%, investment funds 16% and other investors about a fifth – yet more than a sixth cannot be traced to a holder.",
+      "regulator": "BIS",
+      "country": "Global",
+      "type": "Research",
+      "feed_url": "https://www.bis.org/doclist/bis_fsi_publs.rss"
+    },
     {
       "id": "4380e1df-2fda-81fc-a0f3-f5de78c9ba8f",
       "title": "List of designated CTPPs",
