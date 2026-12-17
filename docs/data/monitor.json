@@ -1,7 +1,51 @@
 {
-  "generated_at": "2026-12-16T22:34:01.647244+00:00",
-  "total_items": 358,
+  "generated_at": "2026-12-17T01:47:29.427575+00:00",
+  "total_items": 352,
   "items": [
+    {
+      "id": "4390e1df-2fda-814c-a850-cb93a161fc77",
+      "title": "Comunicado a la opinión pública",
+      "url": "https://www.superfinanciera.gov.co/10116361",
+      "published": "2026-12-16",
+      "summary": "",
+      "regulator": "SuperFin",
+      "country": "CO",
+      "type": "News",
+      "feed_url": "https://www.superfinanciera.gov.co/publicaciones/10102692/sala-de-prensacomunicados-de-prensa-comunicados-de-prensa-10102692/"
+    },
+    {
+      "id": "4390e1df-2fda-81f8-8a1d-ea21a125bb0a",
+      "title": "Cuarta sesión de 2026 del Comité Técnico del Fondo de Pensiones para el Bienestar",
+      "url": "https://www.banxico.org.mx/publicaciones-y-prensa/miscelaneos/{CF7A3FCA-29F1-EC4F-C544-37CBC61B2CAC}.pdf",
+      "published": "2026-12-16",
+      "summary": "",
+      "regulator": "Banxico",
+      "country": "MX",
+      "type": "News",
+      "feed_url": "https://www.banxico.org.mx/noticias/noticias001.html"
+    },
+    {
+      "id": "4390e1df-2fda-81e9-aa59-cc2f921e764e",
+      "title": "\"On the Phone, It's Better\": Digital Payments as a Gateway to Financial Inclusion in Mozambique",
+      "url": "https://www.worldbank.org/en/news/feature/2026/12/16/digital-payments-gateway-to-financial-inclusion-in-mozambique",
+      "published": "2026-12-16",
+      "summary": "",
+      "regulator": "World Bank",
+      "country": "Global",
+      "type": "News",
+      "feed_url": "https://www.worldbank.org/ext/en/news"
+    },
+    {
+      "id": "4390e1df-2fda-8130-8349-dfe733db75fe",
+      "title": "Renewed Conflict Deepens Economic Strain in Yemen",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/12/16/renewed-conflict-deepens-economic-strain-in-yemen",
+      "published": "2026-12-16",
+      "summary": "",
+      "regulator": "World Bank",
+      "country": "Global",
+      "type": "News",
+      "feed_url": "https://www.worldbank.org/ext/en/news"
+    },
     {
       "id": "4380e1df-2fda-81b7-8218-d5c57eabcd75",
       "title": "XII Reporte de Inclusión Financiera de FELABAN:",
@@ -144,6 +188,39 @@
       "country": "EU",
       "type": "Publications",
       "feed_url": "https://www.eba.europa.eu/publications-and-media/publications"
+    },
+    {
+      "id": "4390e1df-2fda-813c-aeda-df42ef2ca624",
+      "title": "World Bank Group Approves $150 Million in IDA Grants to Boost Health, Food Security and Resilience in South Sudan",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/12/15/150-million-ida-grants-to-boost-health-food-security-resilience-south-sudan",
+      "published": "2026-12-15",
+      "summary": "",
+      "regulator": "World Bank",
+      "country": "Global",
+      "type": "News",
+      "feed_url": "https://www.worldbank.org/ext/en/news"
+    },
+    {
+      "id": "4390e1df-2fda-8180-9c86-d4752f2d038a",
+      "title": "World Bank Supports Safer, Climate-Resilient Roads in Brazil’s Piauí State",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/12/15/brazil-world-bank-supports-safer-climate-resilient-roads-piaui-state",
+      "published": "2026-12-15",
+      "summary": "",
+      "regulator": "World Bank",
+      "country": "Global",
+      "type": "News",
+      "feed_url": "https://www.worldbank.org/ext/en/news"
+    },
+    {
+      "id": "4390e1df-2fda-8150-aee6-e98157615201",
+      "title": "Sierra Leone’s Stabilization Gains Are Being Tested by Renewed Economic Pressure",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/12/15/sierra-leone-stabilization-gains-are-being-tested-by-renewed-economic-pressure",
+      "published": "2026-12-15",
+      "summary": "",
+      "regulator": "World Bank",
+      "country": "Global",
+      "type": "News",
+      "feed_url": "https://www.worldbank.org/ext/en/news"
     },
     {
       "id": "4380e1df-2fda-8193-8b28-d639625e5ff7",
@@ -331,6 +408,17 @@
       "country": "Global",
       "type": "News",
       "feed_url": "https://www.bis.org/doclist/all_pressrels.rss"
+    },
+    {
+      "id": "4390e1df-2fda-8121-9782-fbca55a80763",
+      "title": "Building the Foundations of Lasting Resilience in Eastern Chad",
+      "url": "https://www.worldbank.org/en/news/feature/2026/12/14/building-the-foundations-of-lasting-resilience-in-eastern-chad",
+      "published": "2026-12-14",
+      "summary": "",
+      "regulator": "World Bank",
+      "country": "Global",
+      "type": "News",
+      "feed_url": "https://www.worldbank.org/ext/en/news"
     },
     {
       "id": "4380e1df-2fda-81c7-b27a-ca432599e667",
@@ -3026,160 +3114,6 @@
       "country": "EU",
       "type": "News",
       "feed_url": "https://www.ecb.europa.eu/rss/press.html"
-    },
-    {
-      "id": "4280e1df-2fda-8199-b5c3-f52607987de4",
-      "title": "OCC Appoints Receiver for United Fidelity Bank, Evansville, Indiana",
-      "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-106.html",
-      "published": "2026-11-27",
-      "summary": "The Office of the Comptroller of the Currency (OCC) today appointed the Federal Deposit Insurance Corporation (FDIC) as receiver for United Fidelity Bank, F.S.B., Evansville, Indiana. As of September 30, 2026, the institution had approximately $5.9 billion in total assets.",
-      "regulator": "OCC",
-      "country": "US",
-      "type": "News",
-      "feed_url": "https://www.occ.treas.gov/rss/occ_news.xml"
-    },
-    {
-      "id": "4260e1df-2fda-815f-a74e-f64daf8d6730",
-      "title": "Estamos donde más nos necesitan del 1 al 5 de diciembre de 2026",
-      "url": "https://www.superfinanciera.gov.co/10116341",
-      "published": "2026-11-27",
-      "summary": "",
-      "regulator": "SuperFin",
-      "country": "CO",
-      "type": "News",
-      "feed_url": "https://www.superfinanciera.gov.co/publicaciones/10102692/sala-de-prensacomunicados-de-prensa-comunicados-de-prensa-10102692/"
-    },
-    {
-      "id": "4250e1df-2fda-811c-952c-d10b5b21b99f",
-      "title": "SBS promueve una mayor competencia en la afiliación al Sistema Privado de Pensiones con la octava licitación",
-      "url": "https://www.sbs.gob.pe/noticia/detallenoticia?IdNoticia=4042",
-      "published": "2026-11-27",
-      "summary": "",
-      "regulator": "SBS Perú",
-      "country": "PE",
-      "type": "News",
-      "feed_url": "https://www.sbs.gob.pe/notadeprensa"
-    },
-    {
-      "id": "4250e1df-2fda-815c-a5a4-cc9e88ccd3c4",
-      "title": "Nueva jornada educativa en Chía para prevenir la captación no autorizada de dinero y las ofertas de créditos ilegales",
-      "url": "https://www.superfinanciera.gov.co/10116340",
-      "published": "2026-11-27",
-      "summary": "",
-      "regulator": "SuperFin",
-      "country": "CO",
-      "type": "News",
-      "feed_url": "https://www.superfinanciera.gov.co/publicaciones/10102692/sala-de-prensacomunicados-de-prensa-comunicados-de-prensa-10102692/"
-    },
-    {
-      "id": "4250e1df-2fda-81c3-b7f5-c1012a4576fe",
-      "title": "Producto Interno Bruto Trimestral (PIBT). Año base 2018. Por el Método del Gasto",
-      "url": "https://www.inegi.org.mx/app/saladeprensa/noticia/11442",
-      "published": "2026-11-27",
-      "summary": "Representó la remuneración de los asalariados 29.8% del PIB en el segundo trimestre de 2026",
-      "regulator": "INEGI",
-      "country": "MX",
-      "type": "News",
-      "feed_url": "https://www.inegi.org.mx/rss/noticias/xmlfeeds?p=2,1"
-    },
-    {
-      "id": "4250e1df-2fda-81b5-a121-e9cecff426ca",
-      "title": "Producto Interno Bruto Trimestral (PIBT). Año base 2018. Por el Método del Ingreso",
-      "url": "https://www.inegi.org.mx/app/saladeprensa/noticia/11441",
-      "published": "2026-11-27",
-      "summary": "Representó la remuneración de los asalariados 29.8% del PIB en el segundo trimestre de 2026",
-      "regulator": "INEGI",
-      "country": "MX",
-      "type": "News",
-      "feed_url": "https://www.inegi.org.mx/rss/noticias/xmlfeeds?p=2,1"
-    },
-    {
-      "id": "4250e1df-2fda-815d-8723-fd866b66a994",
-      "title": "Cuentas por Sectores Institucionales Trimestrales (CSIT). Año base 2018",
-      "url": "https://www.inegi.org.mx/app/saladeprensa/noticia/11440",
-      "published": "2026-11-27",
-      "summary": "Generaron Sociedades no financieras y Hogares 78.7% del PIB, en el segundo trimestre de 2026",
-      "regulator": "INEGI",
-      "country": "MX",
-      "type": "News",
-      "feed_url": "https://www.inegi.org.mx/rss/noticias/xmlfeeds?p=2,1"
-    },
-    {
-      "id": "4250e1df-2fda-81a2-9896-ee15bf4dba69",
-      "title": "Cuenta Satélite de las Instituciones sin Fines de Lucro de México (CSISFLM). Año base 2018",
-      "url": "https://www.inegi.org.mx/app/saladeprensa/noticia/11439",
-      "published": "2026-11-27",
-      "summary": "En 2025, las instituciones sin fines de lucro y el valor económico del trabajo de las personas voluntarias contribuyeron con 3.4% del PIB del total de la economía",
-      "regulator": "INEGI",
-      "country": "MX",
-      "type": "News",
-      "feed_url": "https://www.inegi.org.mx/rss/noticias/xmlfeeds?p=2,1"
-    },
-    {
-      "id": "4250e1df-2fda-8156-ae6d-d1e26428df94",
-      "title": "Balanza Comercial de Mercancías de México",
-      "url": "https://www.inegi.org.mx/app/saladeprensa/noticia/11443",
-      "published": "2026-11-27",
-      "summary": "Aumentaron las exportaciones 30.2% y las importaciones 30.8%, a tasa anual, en octubre de 2026",
-      "regulator": "INEGI",
-      "country": "MX",
-      "type": "News",
-      "feed_url": "https://www.inegi.org.mx/rss/noticias/xmlfeeds?p=2,1"
-    },
-    {
-      "id": "4250e1df-2fda-816c-96b1-f7f01c388066",
-      "title": "Synthetic controls meet Lucas! Unifying causal effects and structural decompositions",
-      "url": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3313~bef94fc3fa.en.pdf",
-      "published": "2026-11-27",
-      "summary": "This paper merges two large literatures in macroeconomics, Synthetic Control Method (SCM) and Dynamic Stochastic General Equilibrium (DSGE) models, into a single framework. SCM effectively estimates causal treatment effects but lacks insights into underlying economic mechanisms, and it does not offer a framework for policy analysis: its estimated effect is a reduced-form object that shifts with the policy regime, leaving it exposed to the Lucas critique. By integrating SCM outcomes into a micro-founded DSGE framework, representing the treatment as an observable event that loads on the model’s structural shocks, we identify the transmission channels underlying the SCM-estimated treatment effects and enhance structural interpretation. Our approach recovers policy-invariant structural primitives rather than the regime-dependent gap, enabling counterfactual policy analysis that is robust to the Lucas critique. It thereby unites the empirical transparency of synthetic controls with the structural discipline of DSGE models – two complementary literatures that have long developed in isolation.",
-      "regulator": "ECB",
-      "country": "EU",
-      "type": "Publications",
-      "feed_url": "https://www.ecb.europa.eu/rss/pub.html"
-    },
-    {
-      "id": "4250e1df-2fda-81e3-aee6-c126ddee06f6",
-      "title": "ECB Consumer Expectations Survey results – October 2026",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
-      "published": "2026-11-27",
-      "summary": "",
-      "regulator": "ECB",
-      "country": "EU",
-      "type": "News",
-      "feed_url": "https://www.ecb.europa.eu/rss/press.html"
-    },
-    {
-      "id": "4250e1df-2fda-817e-942f-c0314339254d",
-      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-      "published": "2026-11-27",
-      "summary": "",
-      "regulator": "ECB",
-      "country": "EU",
-      "type": "News",
-      "feed_url": "https://www.ecb.europa.eu/rss/press.html"
-    },
-    {
-      "id": "4250e1df-2fda-818d-89e9-faa1de931969",
-      "title": "2026 11 15 PMR - Jonathan Overett Somnier",
-      "url": "https://www.eba.europa.eu/sites/default/files/2026-11/b5033996-990a-409a-8631-bd2e19663106/2026%2011%2015%20PMR%20-%20Jonathan%20Overett%20Somnier%20%281%29.pdf",
-      "published": "2026-11-27",
-      "summary": "",
-      "regulator": "EBA",
-      "country": "EU",
-      "type": "Publications",
-      "feed_url": "https://www.eba.europa.eu/publications-and-media/publications"
-    },
-    {
-      "id": "4250e1df-2fda-813d-84e7-d788dbd245c1",
-      "title": "Banking across borders: where to lend from differs by sector",
-      "url": "https://www.bis.org/publications/working-paper-1400-banking-across-borders-where-lend-differs-sector",
-      "published": "2026-11-27",
-      "summary": "Where do globally active banks choose to lend from? We study the geography of crossborder bank lending using BIS international banking statistics that identify the parent-bank nationality, the location where cross-border claims are booked, and the borrower country.",
-      "regulator": "BIS",
-      "country": "Global",
-      "type": "Research",
-      "feed_url": "https://www.bis.org/doclist/bis_fsi_publs.rss"
     },
     {
       "id": "3e40e1df-2fda-8169-b639-e7f7f971ca99",
