@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-17T19:36:52.235262+00:00",
-  "total_items": 387,
+  "generated_at": "2026-12-18T00:21:59.727763+00:00",
+  "total_items": 388,
   "items": [
+    {
+      "id": "43a0e1df-2fda-8123-af2f-c1c35d707e2b",
+      "title": "Índice de Capitalización de la banca múltiple al cierre de octubre de 2026",
+      "url": "https://www.gob.mx/cnbv/prensa/indice-de-capitalizacion-de-la-banca-multiple-al-cierre-de-octubre-de-2026?idiom=es",
+      "published": "2026-12-17",
+      "summary": "",
+      "regulator": "CNBV",
+      "country": "MX",
+      "type": "News",
+      "feed_url": "https://www.gob.mx/cnbv/archivo/prensa?idiom=es"
+    },
+    {
+      "id": "43a0e1df-2fda-81e2-a635-cd9de2616e10",
+      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+      "published": "2026-12-17",
+      "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "regulator": "FRB",
+      "country": "US",
+      "type": "News",
+      "feed_url": "https://www.federalreserve.gov/feeds/press_all.xml"
+    },
     {
       "id": "4390e1df-2fda-8193-a1d3-d9223acd146e",
       "title": "SBS publica proyectos normativos sobre ética e idoneidad del personal de inversión y el proceso de inversión de fondos de pensiones",
@@ -3488,17 +3510,6 @@
       "country": "Global",
       "type": "Research",
       "feed_url": "https://www.bis.org/doclist/bis_fsi_publs.rss"
-    },
-    {
-      "id": "4260e1df-2fda-813b-8de6-d2f34ecfe072",
-      "title": "Boris Vujčić: Interview with Kurier",
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-      "published": "2026-11-28",
-      "summary": "",
-      "regulator": "ECB",
-      "country": "EU",
-      "type": "News",
-      "feed_url": "https://www.ecb.europa.eu/rss/press.html"
     },
     {
       "id": "3e40e1df-2fda-8169-b639-e7f7f971ca99",
