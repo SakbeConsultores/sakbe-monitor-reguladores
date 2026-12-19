@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-19T19:03:27.723140+00:00",
-  "total_items": 426,
+  "generated_at": "2026-12-19T23:50:16.716812+00:00",
+  "total_items": 428,
   "items": [
+    {
+      "id": "43b0e1df-2fda-81dc-bfb6-f951467e0399",
+      "title": "Better Schools and Health Facilities Can Lay the Foundation for Jobs and Growth in Timor-Leste",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/12/18/better-schools-and-health-facilities-can-lay-the-foundation-for-jobs-and-growth-in",
+      "published": "2026-12-18",
+      "summary": "",
+      "regulator": "World Bank",
+      "country": "Global",
+      "type": "News",
+      "feed_url": "https://www.worldbank.org/ext/en/news"
+    },
     {
       "id": "43b0e1df-2fda-8192-bf2c-eb69c84b84a4",
       "title": "Creating Better and Safer Jobs in Nepal’s Forestry Sector",
@@ -397,6 +408,17 @@
       "country": "Global",
       "type": "Research",
       "feed_url": "https://www.bis.org/doclist/bis_fsi_publs.rss"
+    },
+    {
+      "id": "43b0e1df-2fda-81c6-a3d0-d93bb761f836",
+      "title": "Togo Uses Innovative Debt Financing to Expand Electricity Access and Support Job Creation",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/12/17/togo-innovative-debt-financing-expand-electricity-access-and-support-job-creation",
+      "published": "2026-12-17",
+      "summary": "",
+      "regulator": "World Bank",
+      "country": "Global",
+      "type": "News",
+      "feed_url": "https://www.worldbank.org/ext/en/news"
     },
     {
       "id": "43b0e1df-2fda-81f4-9f3c-c8a8609793fa",
