@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-19T00:14:13.297379+00:00",
-  "total_items": 424,
+  "generated_at": "2026-12-19T19:03:27.723140+00:00",
+  "total_items": 426,
   "items": [
+    {
+      "id": "43b0e1df-2fda-8192-bf2c-eb69c84b84a4",
+      "title": "Creating Better and Safer Jobs in Nepal’s Forestry Sector",
+      "url": "https://www.worldbank.org/en/news/feature/2026/12/18/creating-better-and-safer-jobs-in-nepal-s-forestry-sector",
+      "published": "2026-12-18",
+      "summary": "",
+      "regulator": "World Bank",
+      "country": "Global",
+      "type": "News",
+      "feed_url": "https://www.worldbank.org/ext/en/news"
+    },
     {
       "id": "43b0e1df-2fda-81b5-8a34-e6ac93fb5462",
       "title": "Estamos donde más nos necesitan del 21 al 23 de diciembre de 2026",
@@ -386,6 +397,17 @@
       "country": "Global",
       "type": "Research",
       "feed_url": "https://www.bis.org/doclist/bis_fsi_publs.rss"
+    },
+    {
+      "id": "43b0e1df-2fda-81f4-9f3c-c8a8609793fa",
+      "title": "When Restoring the Land Restores Lives",
+      "url": "https://www.worldbank.org/en/news/feature/2026/12/17/when-restoring-the-land-restores-lives",
+      "published": "2026-12-17",
+      "summary": "",
+      "regulator": "World Bank",
+      "country": "Global",
+      "type": "News",
+      "feed_url": "https://www.worldbank.org/ext/en/news"
     },
     {
       "id": "43a0e1df-2fda-8123-af2f-c1c35d707e2b",
