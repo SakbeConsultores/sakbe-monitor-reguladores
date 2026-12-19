@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-18T19:37:17.841240+00:00",
-  "total_items": 423,
+  "generated_at": "2026-12-19T00:14:13.297379+00:00",
+  "total_items": 424,
   "items": [
+    {
+      "id": "43b0e1df-2fda-81b5-8a34-e6ac93fb5462",
+      "title": "Estamos donde más nos necesitan del 21 al 23 de diciembre de 2026",
+      "url": "https://www.superfinanciera.gov.co/10116365",
+      "published": "2026-12-18",
+      "summary": "",
+      "regulator": "SuperFin",
+      "country": "CO",
+      "type": "News",
+      "feed_url": "https://www.superfinanciera.gov.co/publicaciones/10102692/sala-de-prensacomunicados-de-prensa-comunicados-de-prensa-10102692/"
+    },
     {
       "id": "43a0e1df-2fda-81ea-8254-f9e9c8088b82",
       "title": "Publicación de la Encuesta Nacional sobre las Finanzas de los Hogares (ENFIH) 2023",
