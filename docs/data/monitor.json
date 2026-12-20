@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-19T23:50:16.716812+00:00",
-  "total_items": 428,
+  "generated_at": "2026-12-20T19:10:14.516313+00:00",
+  "total_items": 411,
   "items": [
+    {
+      "id": "43c0e1df-2fda-81de-931e-d3db617c7f76",
+      "title": "World Bank Supports Viet Nam in Advancing Sustainable Growth and Job Creation Through Economic Reforms and Clean Energy Infrastructure",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/12/18/world-bank-supports-viet-nam-in-advancing-sustainable-growth-and-job-creation",
+      "published": "2026-12-18",
+      "summary": "",
+      "regulator": "World Bank",
+      "country": "Global",
+      "type": "News",
+      "feed_url": "https://www.worldbank.org/ext/en/news"
+    },
     {
       "id": "43b0e1df-2fda-81dc-bfb6-f951467e0399",
       "title": "Better Schools and Health Facilities Can Lay the Foundation for Jobs and Growth in Timor-Leste",
@@ -3752,204 +3763,6 @@
       "country": "EU",
       "type": "News",
       "feed_url": "https://www.ecb.europa.eu/rss/press.html"
-    },
-    {
-      "id": "42a0e1df-2fda-81ff-bb95-c47e7cb24f29",
-      "title": "Comptroller's Handbook: Consumer Leasing Act",
-      "url": "https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/consumer-leasing-act/index-consumer-leasing-act.html",
-      "published": "2026-11-30",
-      "summary": "This booklet provides information about the Consumer Leasing Act (15 USC 1667 et seq.) and Regulation M (12 CFR 1013).",
-      "regulator": "OCC",
-      "country": "US",
-      "type": "Publications",
-      "feed_url": "https://www.occ.treas.gov/rss/occ-publications.xml"
-    },
-    {
-      "id": "4290e1df-2fda-81cd-820c-d6bd340e74ac",
-      "title": "Resultados Encuesta FELABAN sobre la implementación de las Recomendaciones de Basilea en América Latina",
-      "url": "https://felaban.com/resultados-encuesta-felaban-sobre-la-implementacion-de-las-recomendaciones-de-basilea-en-america-latina/",
-      "published": "2026-11-30",
-      "summary": "Luego de varios años de avance en el cronograma de aplicación del Acuerdo de Supervisión Bancaria de Basilea III, la Federación Latinoamericana de Bancos, FELABAN, realiza un sondeo entre sus asociaciones para tomar el pulso de la aplicación del acuerdo en América Latina. El documento mira en primera instancia algunos de los resultados de capitalización y apalancamiento, así como de consumo de capital revelados por el Bank International of Seattlements, en sus estadísticas anuales. Posteriormente se hace una revisión de literatura internacional reciente sobre el tema de Basilea III. Finalmente, se presentan los resultados de la encuesta donde se observan importantes avances en temas como capitalización, apalancamiento, liquidez, entidades de importancia sistémica, OTC, deuda soberana, y pruebas de tensión (stress",
-      "regulator": "FELABAN",
-      "country": "LatAm Regional",
-      "type": "News",
-      "feed_url": "https://felaban.com/noticias/"
-    },
-    {
-      "id": "4290e1df-2fda-8161-9998-ea441fa87310",
-      "title": "SBS fortalece marco legal de la gestión de la seguridad de la información y ciberseguridad",
-      "url": "https://www.sbs.gob.pe/noticia/detallenoticia?IdNoticia=4043",
-      "published": "2026-11-30",
-      "summary": "",
-      "regulator": "SBS Perú",
-      "country": "PE",
-      "type": "News",
-      "feed_url": "https://www.sbs.gob.pe/notadeprensa"
-    },
-    {
-      "id": "4290e1df-2fda-814f-83d3-e8357e79678d",
-      "title": "Superfinanciera ajusta la metodología de la TIBC para que refleje las condiciones reales del mercado",
-      "url": "https://www.superfinanciera.gov.co/10116343",
-      "published": "2026-11-30",
-      "summary": "",
-      "regulator": "SuperFin",
-      "country": "CO",
-      "type": "News",
-      "feed_url": "https://www.superfinanciera.gov.co/publicaciones/10102692/sala-de-prensacomunicados-de-prensa-comunicados-de-prensa-10102692/"
-    },
-    {
-      "id": "4290e1df-2fda-8127-a312-e4b522864564",
-      "title": "Información de la Carta de Uso del Suelo y Vegetación a escala 1:250,000, (USYV) 2025",
-      "url": "https://www.inegi.org.mx/app/saladeprensa/noticia/11444",
-      "published": "2026-11-30",
-      "summary": "En 2023, casi la mitad de la superficie analizada del territorio nacional conservaba su vegetación original",
-      "regulator": "INEGI",
-      "country": "MX",
-      "type": "News",
-      "feed_url": "https://www.inegi.org.mx/rss/noticias/xmlfeeds?p=2,1"
-    },
-    {
-      "id": "4290e1df-2fda-81ad-9b21-f590f4d39434",
-      "title": "Índices Globales de Personal y Remuneraciones de los Sectores Económicos (IGPERSE)",
-      "url": "https://www.inegi.org.mx/app/saladeprensa/noticia/11445",
-      "published": "2026-11-30",
-      "summary": "Disminuyó 0.1% el índice global de personal ocupado respecto al mes previo, en septiembre de 2026",
-      "regulator": "INEGI",
-      "country": "MX",
-      "type": "News",
-      "feed_url": "https://www.inegi.org.mx/rss/noticias/xmlfeeds?p=2,1"
-    },
-    {
-      "id": "4290e1df-2fda-8161-9a43-d42fc3deaf74",
-      "title": "Estadísticas a propósito de...",
-      "url": "https://www.inegi.org.mx/app/saladeprensa/noticia/11446",
-      "published": "2026-11-30",
-      "summary": "En 2023, 102 285 unidades económicas en el país emplearon a personas con algún tipo de discapacidad",
-      "regulator": "INEGI",
-      "country": "MX",
-      "type": "Statistical Releases",
-      "feed_url": "https://www.inegi.org.mx/rss/noticias/xmlfeeds?p=2,3"
-    },
-    {
-      "id": "4290e1df-2fda-811f-a93d-f51468f01bd1",
-      "title": "Coeficiente de Cobertura de Liquidez y Coeficiente de Financiamiento Estable Neto al tercer trimestre de 2026",
-      "url": "https://www.gob.mx/cnbv/prensa/coeficiente-de-cobertura-de-liquidez-y-coeficiente-de-financiamiento-estable-neto-al-tercer-trimestre-de-2026?idiom=es",
-      "published": "2026-11-30",
-      "summary": "",
-      "regulator": "CNBV",
-      "country": "MX",
-      "type": "News",
-      "feed_url": "https://www.gob.mx/cnbv/archivo/prensa?idiom=es"
-    },
-    {
-      "id": "4290e1df-2fda-8103-bb6d-e6c0457b9700",
-      "title": "A multivariate scenario simulator",
-      "url": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3314~d53b357635.en.pdf",
-      "published": "2026-11-30",
-      "summary": "Stress scenarios must be empirically disciplined, severe enough to matter and scalable to large panels. Existing tools rarely deliver all three. We introduce the Multivariate Scenario Simulator (MSS), a nonparametric framework that resamples entire residual vectors from their empirical joint distribution. Each draw keeps a historical date intact, so the joint behaviour of all variables, asymmetric tails included, carries over without estimating a single dependence parameter. To condition on a stress narrative, we tilt the probabilities of drawing each historical date so that a few trigger variables reach their stress levels. The other variables follow the triggers through their historical co-movement, without any structural identification. Two measures make each scenario auditable: plausibility, the share of history on which it rests, and severity, how far its outcomes move in the adverse direction. Plotted against each other, we find that combining triggers can raise severity at a given plausibility. We illustrate the framework on a large set of financial series and on the Financial Shock Simulator (FSS), the version that runs at the European Central Bank.",
-      "regulator": "ECB",
-      "country": "EU",
-      "type": "Publications",
-      "feed_url": "https://www.ecb.europa.eu/rss/pub.html"
-    },
-    {
-      "id": "4290e1df-2fda-8100-b598-f4030a85414a",
-      "title": "Piero Cipollone: Interview with The Asian Banker",
-      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
-      "published": "2026-11-30",
-      "summary": "",
-      "regulator": "ECB",
-      "country": "EU",
-      "type": "News",
-      "feed_url": "https://www.ecb.europa.eu/rss/press.html"
-    },
-    {
-      "id": "4290e1df-2fda-8139-bef8-fb5f0abc96c9",
-      "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-      "published": "2026-11-30",
-      "summary": "",
-      "regulator": "ECB",
-      "country": "EU",
-      "type": "News",
-      "feed_url": "https://www.ecb.europa.eu/rss/press.html"
-    },
-    {
-      "id": "4290e1df-2fda-815b-8ad2-e5e6e8e3d096",
-      "title": "C_2024_8389_1_ANNEX_EN_V3_P1_3682615.XLSX",
-      "url": "https://www.eba.europa.eu/sites/default/files/2026-11/b665eeda-bdf9-4ca9-9ba8-c4f7be4ee1d3/C_2024_8389_1_ANNEX_EN_V3_P1_3682615.XLSX",
-      "published": "2026-11-30",
-      "summary": "",
-      "regulator": "EBA",
-      "country": "EU",
-      "type": "Publications",
-      "feed_url": "https://www.eba.europa.eu/publications-and-media/publications"
-    },
-    {
-      "id": "4290e1df-2fda-81fb-af69-cff00bf0725e",
-      "title": "C_2025_8378_1_EN_annexe_acte_autonome_cp_part1_v7",
-      "url": "https://www.eba.europa.eu/sites/default/files/2026-11/b4723581-12a0-4224-bc26-1e3bd5447711/C_2025_8378_1_EN_annexe_acte_autonome_cp_part1_v7.pdf",
-      "published": "2026-11-30",
-      "summary": "",
-      "regulator": "EBA",
-      "country": "EU",
-      "type": "Publications",
-      "feed_url": "https://www.eba.europa.eu/publications-and-media/publications"
-    },
-    {
-      "id": "4290e1df-2fda-8131-854d-c012fc55b97b",
-      "title": "Opening speech",
-      "url": "https://www.eba.europa.eu/sites/default/files/2026-11/7182462a-d8a1-4e5e-82a7-0d5801db94fd/2026%20EBA%20POLICY%20RESEARCH%20WORKSHOP%20-%20Chair%20opening%20remarks.pdf",
-      "published": "2026-11-30",
-      "summary": "",
-      "regulator": "EBA",
-      "country": "EU",
-      "type": "Publications",
-      "feed_url": "https://www.eba.europa.eu/publications-and-media/publications"
-    },
-    {
-      "id": "4290e1df-2fda-81a1-afb7-e58dc23b7eda",
-      "title": "Board of Appeal - DallBogg v EIOPA - Decision BoA-D-2024-05",
-      "url": "https://www.eba.europa.eu/sites/default/files/2026-11/4a3decd8-fd0e-459a-9fe6-b6f2010a8619/DallBogg%20v%20EIOPA%2018.11.2026%20%281%29.pdf",
-      "published": "2026-11-30",
-      "summary": "",
-      "regulator": "EBA",
-      "country": "EU",
-      "type": "Publications",
-      "feed_url": "https://www.eba.europa.eu/publications-and-media/publications"
-    },
-    {
-      "id": "4290e1df-2fda-81e3-b356-fabca4709213",
-      "title": "Joint Board of Appeal dismisses DallBogg: Life and Health AD’s appeal against EIOPA on access to documents",
-      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/joint-board-appeal-dismisses-dallbogg-life-and-health-ads-appeal-against-eiopa-access-documents",
-      "published": "2026-11-30",
-      "summary": "The Joint Board of Appeal of the European Supervisory Authorities (EBA, EIOPA and ESMA – the ESAs) has dismissed an appeal brought by Insurance Joint-Stock Company DallBogg: Life and Health AD (DallBogg) against the European Insurance and Occupational Pensions Authority (EIOPA).",
-      "regulator": "EBA",
-      "country": "EU",
-      "type": "News",
-      "feed_url": "https://eba.europa.eu/news-press/news/rss.xml"
-    },
-    {
-      "id": "4290e1df-2fda-81cc-9995-e877ed5057ad",
-      "title": "World Bank Group Report: Egypt Can Unlock More and Better Jobs Through Export-Oriented Growth",
-      "url": "https://www.worldbank.org/en/news/press-release/2026/11/30/world-bank-group-report-egypt-can-unlock-more-and-better-jobs-through-export-orien",
-      "published": "2026-11-30",
-      "summary": "",
-      "regulator": "World Bank",
-      "country": "Global",
-      "type": "News",
-      "feed_url": "https://www.worldbank.org/ext/en/news"
-    },
-    {
-      "id": "4290e1df-2fda-81a8-9b9a-d75749369274",
-      "title": "When China buys, not when it sells: the divergent global inflation effects of Chinese shocks",
-      "url": "https://www.bis.org/publications/working-paper-1401-when-china-buys-not-when-it-sells-divergent-global-inflation-effects-chinese-shocks",
-      "published": "2026-11-30",
-      "summary": "This paper studies how structural shocks in China affect inflation across 56 economies over 2007–2025. We identify Chinese demand and supply shocks using a sign-restricted Bayesian SVAR that distinguishes domestic Chinese disturbances from global shocks, and trace their international effects using panel local projections.",
-      "regulator": "BIS",
-      "country": "Global",
-      "type": "Research",
-      "feed_url": "https://www.bis.org/doclist/bis_fsi_publs.rss"
     },
     {
       "id": "3e40e1df-2fda-8169-b639-e7f7f971ca99",
