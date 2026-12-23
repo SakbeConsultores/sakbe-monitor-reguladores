@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-22T20:48:33.895096+00:00",
-  "total_items": 417,
+  "generated_at": "2026-12-23T01:12:07.587240+00:00",
+  "total_items": 402,
   "items": [
+    {
+      "id": "43f0e1df-2fda-816e-a3dd-d5dcef478812",
+      "title": "World Bank Supports Mauritania’s Reforms to Expand Jobs and Economic Opportunities",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/12/22/world-bank-supports-mauritania-s-reforms-to-expand-jobs-and-economic-opportunities",
+      "published": "2026-12-22",
+      "summary": "",
+      "regulator": "World Bank",
+      "country": "Global",
+      "type": "News",
+      "feed_url": "https://www.worldbank.org/ext/en/news"
+    },
     {
       "id": "43e0e1df-2fda-812f-94cc-d77e95c4ff56",
       "title": "SBS publica proyecto que fortalece la norma sobre emisión de instrumentos financieros",
@@ -3653,182 +3664,6 @@
       "country": "EU",
       "type": "News",
       "feed_url": "https://www.ecb.europa.eu/rss/press.html"
-    },
-    {
-      "id": "42c0e1df-2fda-81aa-baf3-e86d8352c4fa",
-      "title": "From the Ground Up: Creating Jobs and Economic Opportunity in Rural Liberia",
-      "url": "https://www.worldbank.org/en/news/feature/2026/12/03/from-the-ground-up-creating-jobs-and-economic-opportunity-in-rural-liberia",
-      "published": "2026-12-03",
-      "summary": "",
-      "regulator": "World Bank",
-      "country": "Global",
-      "type": "News",
-      "feed_url": "https://www.worldbank.org/ext/en/news"
-    },
-    {
-      "id": "42c0e1df-2fda-81ae-bda6-ecc1a5ca2b95",
-      "title": "Tajikistan Bolsters Disaster Preparedness with World Bank Support",
-      "url": "https://www.worldbank.org/en/news/press-release/2026/12/03/tajikistan-bolsters-disaster-preparedness-with-world-bank-support",
-      "published": "2026-12-03",
-      "summary": "",
-      "regulator": "World Bank",
-      "country": "Global",
-      "type": "News",
-      "feed_url": "https://www.worldbank.org/ext/en/news"
-    },
-    {
-      "id": "42b0e1df-2fda-818a-87fd-e20901310ff2",
-      "title": "Resultados de la Subasta Sindicada de Valores Gubernamentales ASG",
-      "url": "https://www.banxico.org.mx/apps/dao-web/4/54/7/resultados-subasta-colocaci.html",
-      "published": "2026-12-03",
-      "summary": "",
-      "regulator": "Banxico",
-      "country": "MX",
-      "type": "News",
-      "feed_url": "https://www.banxico.org.mx/noticias/noticias001.html"
-    },
-    {
-      "id": "42b0e1df-2fda-81da-b074-fecba1f8a011",
-      "title": "Women Entrepreneurs are Building Nigeria's Workforce, One Job at a Time",
-      "url": "https://www.worldbank.org/en/news/feature/2026/12/03/women-entrepreneurs-are-building-nigeria-workforce-one-job-at-a-time",
-      "published": "2026-12-03",
-      "summary": "",
-      "regulator": "World Bank",
-      "country": "Global",
-      "type": "News",
-      "feed_url": "https://www.worldbank.org/ext/en/news"
-    },
-    {
-      "id": "42b0e1df-2fda-816e-ae44-e96cb4310f24",
-      "title": "Without safety, there is no development: Confronting gender-based violence in Eastern and Southern Africa",
-      "url": "https://www.worldbank.org/en/news/feature/2026/12/03/confronting-gender-based-violence-in-eastern-and-southern-africa",
-      "published": "2026-12-03",
-      "summary": "",
-      "regulator": "World Bank",
-      "country": "Global",
-      "type": "News",
-      "feed_url": "https://www.worldbank.org/ext/en/news"
-    },
-    {
-      "id": "42b0e1df-2fda-8122-913f-e46203c82402",
-      "title": "Central African Republic: World Bank Group Prepares New Partnership to Accelerate Job Creation, Strengthen Essential Services, and Improve Lives",
-      "url": "https://www.worldbank.org/en/news/press-release/2026/12/03/central-african-republic-jobs-creation-essential-services-improve-lives",
-      "published": "2026-12-03",
-      "summary": "",
-      "regulator": "World Bank",
-      "country": "Global",
-      "type": "News",
-      "feed_url": "https://www.worldbank.org/ext/en/news"
-    },
-    {
-      "id": "42b0e1df-2fda-81ee-aada-e352f46df8ed",
-      "title": "SBS propone medidas para una adecuada implementación del Pilar Semicontributivo en el SPP",
-      "url": "https://www.sbs.gob.pe/noticia/detallenoticia?IdNoticia=4045",
-      "published": "2026-12-03",
-      "summary": "El proyecto establece medidas para mitigar riesgos operacionales que deberán implementar las empresas administradoras de fondos (EAF), así como fortal",
-      "regulator": "SBS Perú",
-      "country": "PE",
-      "type": "News",
-      "feed_url": "https://www.sbs.gob.pe/notadeprensa"
-    },
-    {
-      "id": "42b0e1df-2fda-81eb-b9bf-fc9354b21a1c",
-      "title": "Censo Nacional de Gobierno Federal (CNGF) 2026",
-      "url": "https://www.inegi.org.mx/app/saladeprensa/noticia/11457",
-      "published": "2026-12-03",
-      "summary": "Los contratos que realizaron las administraciones públicas disminuyeron 8.6%",
-      "regulator": "INEGI",
-      "country": "MX",
-      "type": "News",
-      "feed_url": "https://www.inegi.org.mx/rss/noticias/xmlfeeds?p=2,1"
-    },
-    {
-      "id": "42b0e1df-2fda-81c7-8de3-c046cc4c5c7a",
-      "title": "Censo Nacional de Gobiernos Estatales (CNGE) 2026",
-      "url": "https://www.inegi.org.mx/app/saladeprensa/noticia/11456",
-      "published": "2026-12-03",
-      "summary": "Los contratos que realizaron las administraciones públicas disminuyeron 8.6%",
-      "regulator": "INEGI",
-      "country": "MX",
-      "type": "News",
-      "feed_url": "https://www.inegi.org.mx/rss/noticias/xmlfeeds?p=2,1"
-    },
-    {
-      "id": "42b0e1df-2fda-8108-b110-c98ce73bc69a",
-      "title": "Mediciones Trimestrales de los Puestos de Trabajo y sus Remuneraciones por Entidad Federativa (MTPTREF). Año base 2018",
-      "url": "https://www.inegi.org.mx/app/saladeprensa/noticia/11453",
-      "published": "2026-12-03",
-      "summary": "Aumentaron 1.4% los puestos de trabajo remunerados en el segundo trimestre de 2026, a tasa anual",
-      "regulator": "INEGI",
-      "country": "MX",
-      "type": "News",
-      "feed_url": "https://www.inegi.org.mx/rss/noticias/xmlfeeds?p=2,1"
-    },
-    {
-      "id": "42b0e1df-2fda-8161-a3a6-e03d99b5419a",
-      "title": "Mediciones de la Economía Informal Trimestral por Entidad Federativa (MEITEF). Año base 2018",
-      "url": "https://www.inegi.org.mx/app/saladeprensa/noticia/11454",
-      "published": "2026-12-03",
-      "summary": "Registró un incremento real de 4.8% el Valor Agregado Bruto de la economía informal en el segundo trimestre de 2026, a tasa anual",
-      "regulator": "INEGI",
-      "country": "MX",
-      "type": "News",
-      "feed_url": "https://www.inegi.org.mx/rss/noticias/xmlfeeds?p=2,1"
-    },
-    {
-      "id": "42b0e1df-2fda-81d2-801c-fe8fdda091a9",
-      "title": "Sistema de Indicadores Cíclicos",
-      "url": "https://www.inegi.org.mx/app/saladeprensa/noticia/11455",
-      "published": "2026-12-03",
-      "summary": "No presentó variación el Indicador Coincidente en septiembre de 2026, respecto de agosto",
-      "regulator": "INEGI",
-      "country": "MX",
-      "type": "News",
-      "feed_url": "https://www.inegi.org.mx/rss/noticias/xmlfeeds?p=2,1"
-    },
-    {
-      "id": "42b0e1df-2fda-8172-9828-dc7f82cb5e03",
-      "title": "EBA INNOVATION TRENDS FACTSHEET 2026",
-      "url": "https://www.eba.europa.eu/sites/default/files/2026-12/32cc4974-3358-4712-b2ff-2b6b46565e48/EBA%20innovation%20trends%20factsheet.pdf",
-      "published": "2026-12-03",
-      "summary": "",
-      "regulator": "EBA",
-      "country": "EU",
-      "type": "Publications",
-      "feed_url": "https://www.eba.europa.eu/publications-and-media/publications"
-    },
-    {
-      "id": "42b0e1df-2fda-819e-86c1-f21e1f08b386",
-      "title": "Nearly all EU banks use AI, tokenisation is gaining momentum and preparations for quantum-related security risks should begin now, the EBA Innovation Trends Factsheet shows",
-      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/nearly-all-eu-banks-use-ai-tokenisation-gaining-momentum-and-preparations-quantum-related-security",
-      "published": "2026-12-03",
-      "summary": "The European Banking Authority (EBA) today published its Innovation Trends Factsheet 2026, providing an overview of the main technological developments and emerging innovations shaping the EU/EEA banking and payments sector. It finds that artificial intelligence (AI) is now standard across EU/EEA banking: 99% of banks use it, up 26 percentage points since 2023. The factsheet also points to new risks stemming from dependence on a few technology providers.",
-      "regulator": "EBA",
-      "country": "EU",
-      "type": "News",
-      "feed_url": "https://eba.europa.eu/news-press/news/rss.xml"
-    },
-    {
-      "id": "42b0e1df-2fda-813d-b08a-f5114b2506fb",
-      "title": "Basel Committee review of prudential standard for banks’ cryptoasset exposures",
-      "url": "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures",
-      "published": "2026-12-03",
-      "summary": "The Basel Committee is continuing its review of targeted elements of its prudential standard for banks’ exposures to cryptoassets. An update on this work will be provided in the first quarter of 2027.",
-      "regulator": "BIS",
-      "country": "Global",
-      "type": "News",
-      "feed_url": "https://www.bis.org/doclist/all_pressrels.rss"
-    },
-    {
-      "id": "42b0e1df-2fda-81ce-81f2-cbbebeeba37f",
-      "title": "Foreign demand for stablecoins and the US dollar",
-      "url": "https://www.bis.org/publications/bulletin-141-foreign-demand-stablecoins-and-us-dollar",
-      "published": "2026-12-03",
-      "summary": "Dollar stablecoins are held and used mostly outside the United States: available estimates place two thirds to three quarters of holdings abroad, mainly in emerging market and developing economies.",
-      "regulator": "BIS",
-      "country": "Global",
-      "type": "Research",
-      "feed_url": "https://www.bis.org/doclist/bis_fsi_publs.rss"
     },
     {
       "id": "3e40e1df-2fda-8169-b639-e7f7f971ca99",
