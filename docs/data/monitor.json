@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T20:32:17.311144+00:00",
-  "total_items": 418,
+  "generated_at": "2026-12-25T01:12:50.591675+00:00",
+  "total_items": 417,
   "items": [
     {
       "id": "4400e1df-2fda-8161-b557-f2abe7920269",
@@ -3829,17 +3829,6 @@
       "country": "Global",
       "type": "Research",
       "feed_url": "https://www.bis.org/doclist/bis_fsi_publs.rss"
-    },
-    {
-      "id": "42e0e1df-2fda-81eb-aeab-e143ac71eb1f",
-      "title": "Uzbekistan Becomes a Donor to the International Development Association of the World Bank Group",
-      "url": "https://www.worldbank.org/en/news/press-release/2026/12/05/uzbekistan-becomes-a-donor-to-the-international-development-association-of-the-wor",
-      "published": "2026-12-05",
-      "summary": "",
-      "regulator": "World Bank",
-      "country": "Global",
-      "type": "News",
-      "feed_url": "https://www.worldbank.org/ext/en/news"
     },
     {
       "id": "3e40e1df-2fda-8169-b639-e7f7f971ca99",
