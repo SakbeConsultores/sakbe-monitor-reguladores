@@ -1,7 +1,73 @@
 {
-  "generated_at": "2026-12-29T03:35:02.835147+00:00",
-  "total_items": 344,
+  "generated_at": "2026-12-29T21:48:24.492035+00:00",
+  "total_items": 350,
   "items": [
+    {
+      "id": "4450e1df-2fda-81a5-8478-dc18ed88bf96",
+      "title": "Bank Appeals Process: Final Rule",
+      "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-69.html",
+      "published": "2026-12-29",
+      "summary": "The Office of the Comptroller of the Currency (OCC) is issuing a final rule to establish procedures and policies for appeals of material supervisory determinations by OCC-supervised entities. The rule's changes to the OCC's bank appeals process reflect the OCC's experience administering the process and are intended to enhance the independence and efficiency of the appeals function.",
+      "regulator": "OCC",
+      "country": "US",
+      "type": "Bulletins",
+      "feed_url": "https://www.occ.treas.gov/rss/occ_bulletins.xml"
+    },
+    {
+      "id": "4450e1df-2fda-812b-a2f0-e97e1edab6cc",
+      "title": "OCC Issues Final Rule on the Bank Appeals Process",
+      "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-119.html",
+      "published": "2026-12-29",
+      "summary": "The Office of the Comptroller of the Currency (OCC) today announced a final rule to revise the procedures and policies for appeals by OCC-supervised entities of material supervisory determinations.",
+      "regulator": "OCC",
+      "country": "US",
+      "type": "News",
+      "feed_url": "https://www.occ.treas.gov/rss/occ_news.xml"
+    },
+    {
+      "id": "4450e1df-2fda-8144-b90f-f3620b001a65",
+      "title": "FEDS Paper: Entrepreneurial Risk-Taking, Young Firm Dynamics, and Aggregate Implications",
+      "url": "https://www.federalreserve.gov/econres/feds/entrepreneurial-risk-taking-young-firm-dynamics-and-aggregate-implications.htm",
+      "published": "2026-12-29",
+      "summary": "Joonkyu Choi This paper shows that entrepreneurs' labor market outside options are a key determinant of firm dynamics. I develop a model in which stronger outside options encourage entrepreneurial risk-taking by mitigating the downside of business failure. Consistent with the model, U.S. administrative firm-level data show that, conditional on past performance, startups whose founders had higher pre-entry earnings exhibit higher exit rates but faster and more dispersed growth among survivors. A calibrated general equilibrium model implies that entrepreneurial risk-taking accounts for 40 percent of average firm size and 6.4 percent of GDP, and improving outside options stimulates aggregate activity through greater risk-taking.",
+      "regulator": "FRB",
+      "country": "US",
+      "type": "Papers",
+      "feed_url": "https://www.federalreserve.gov/feeds/working_papers.xml"
+    },
+    {
+      "id": "4450e1df-2fda-818c-b339-e8837cb1bb6d",
+      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+      "published": "2026-12-29",
+      "summary": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "regulator": "FRB",
+      "country": "US",
+      "type": "News",
+      "feed_url": "https://www.federalreserve.gov/feeds/press_all.xml"
+    },
+    {
+      "id": "4450e1df-2fda-813b-8923-d1ffa58909b7",
+      "title": "Deposit stickiness and market power: evidence from the ECB tightening cycle",
+      "url": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3322~af2cd4e6cc.en.pdf",
+      "published": "2026-12-29",
+      "summary": "We demonstrate that banks funded by sticky deposits gained market power relative to their peers during the ECB’s 2022 tightening cycle, even as market power declined sector-wide. Using German bank-level supervisory data (2018–2024), we measure market power with the efficiency-adjusted Lerner index and introduce a novel structural measure of deposit stickiness: the share of stable retail deposits under the Liquidity Coverage Ratio framework. Unlike previous measures, which infer stickiness from an endogenous choice to remain inactive, this metric captures structural switching costs. Our Difference-in-Differences analysis shows that a 10 percentage-point increase in stable retail deposit shares predicts an economically significant rise of 6.0% in market power for the median bank. This poses a policy dilemma: stable retail deposits are simultaneously the most stable form of funding and a source of market power. We propose counter-cyclical dividend restrictions to retain rents as CET1 capital while dampening the incentive to extract them.",
+      "regulator": "ECB",
+      "country": "EU",
+      "type": "Publications",
+      "feed_url": "https://www.ecb.europa.eu/rss/pub.html"
+    },
+    {
+      "id": "4450e1df-2fda-8173-a57c-e19f6bba861c",
+      "title": "Community Reinvestment Act: Revision of Small and Intermediate Small Bank and Savings Association Asset Thresholds",
+      "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-68.html",
+      "published": "2026-12-28",
+      "summary": "The Office of the Comptroller of the Currency (OCC) announced revisions to the asset-size threshold amounts used to define \"small bank or savings association\" and \"intermediate small bank or savings association\" under the Community Reinvestment Act (CRA) regulation (12 CFR 25 (March 29, 2024)). The thresholds-which apply to any national bank, federal savings association, or state savings association[1] (collectively, bank)-become effective January 1, 2027. This bulletin adjusts the threshold amounts based on the annual percentage change in a measure of the Consumer Price Index.",
+      "regulator": "OCC",
+      "country": "US",
+      "type": "Bulletins",
+      "feed_url": "https://www.occ.treas.gov/rss/occ_bulletins.xml"
+    },
     {
       "id": "4450e1df-2fda-81bb-90d4-d0f098739694",
       "title": "SBS refuerza la prevención del lavado de activos en transporte de valores, factoring, leasing y fondos privados",
