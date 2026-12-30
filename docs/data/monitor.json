@@ -1,7 +1,51 @@
 {
-  "generated_at": "2026-12-30T01:51:10.119389+00:00",
-  "total_items": 333,
+  "generated_at": "2026-12-30T21:10:06.543882+00:00",
+  "total_items": 337,
   "items": [
+    {
+      "id": "4460e1df-2fda-8199-b4bf-c8970ede363d",
+      "title": "OCC Reports Third Quarter 2026 Bank Trading Revenue",
+      "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-120.html",
+      "published": "2026-12-30",
+      "summary": "The Office of the Comptroller of the Currency (OCC) reported cumulative trading revenue of U.S. commercial banks and savings associations of $15.0 billion in the third quarter of 2026. The third quarter trading revenue was $6.7 billion, or 30.8%, less than in the previous quarter and $2.9 billion, or 16.4%, less than a year earlier.",
+      "regulator": "OCC",
+      "country": "US",
+      "type": "News",
+      "feed_url": "https://www.occ.treas.gov/rss/occ_news.xml"
+    },
+    {
+      "id": "4460e1df-2fda-8143-8943-c33f201147e0",
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "published": "2026-12-30",
+      "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "regulator": "FRB",
+      "country": "US",
+      "type": "News",
+      "feed_url": "https://www.federalreserve.gov/feeds/press_all.xml"
+    },
+    {
+      "id": "4460e1df-2fda-8191-bada-e9ef9814db80",
+      "title": "Ample reserves for whom? The role of foreign banks in U.S. Monetary policy implementation",
+      "url": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3323~8759502048.en.pdf",
+      "published": "2026-12-30",
+      "summary": "This paper shows how foreign banks’ reserve demand constrains the Federal Reserve’s balance-sheet normalization under its ample-reserves framework. Despite their modest share of U.S. banking activity, foreign banks have at times held more reserves at the Fed than domestic banks combined. Using reserve-supply shocks, we uncover an asymmetry in reserve adjustment: foreign banks absorb substantial reserve inflows during quantitative easing (QE) but do not release reserves symmetrically during quantitative tightening (QT), shifting adjustment towarddomestic banks. We find that reserves at the Fed provide liquidity insurance for foreign banks’ global dollar lending. Banks with larger dollar lending exposures retain more reserves, including during QT. A heterogeneous reserve-demand model shows that these persistent global liquidity needs raise the minimum reserve supply required for stable rate control, even with domestic liquidity needs unchanged.",
+      "regulator": "ECB",
+      "country": "EU",
+      "type": "Publications",
+      "feed_url": "https://www.ecb.europa.eu/rss/pub.html"
+    },
+    {
+      "id": "4460e1df-2fda-816a-b87f-e19ecb3ae4c4",
+      "title": "Monetary developments in the euro area: November 2026",
+      "url": "https://www.ecb.europa.eu//press/stats/md/html/ecb.md2611~4939064c48.en.html",
+      "published": "2026-12-30",
+      "summary": "",
+      "regulator": "ECB",
+      "country": "EU",
+      "type": "Statistical Releases",
+      "feed_url": "https://www.ecb.europa.eu/rss/statpress.html"
+    },
     {
       "id": "4450e1df-2fda-81a5-8478-dc18ed88bf96",
       "title": "Bank Appeals Process: Final Rule",
