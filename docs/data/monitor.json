@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-31T01:35:56.588010+00:00",
-  "total_items": 313,
+  "generated_at": "2026-12-31T21:16:59.103255+00:00",
+  "total_items": 315,
   "items": [
+    {
+      "id": "4470e1df-2fda-81cc-a923-c36c0f35821d",
+      "title": "SBS aprueba norma que establece medidas excepcionales en el sistema de seguros ante el fenómeno El Niño",
+      "url": "https://www.sbs.gob.pe/noticia/detallenoticia?IdNoticia=4060",
+      "published": "2026-12-31",
+      "summary": "La resolución busca agilizar la atención de siniestros, flexibilizar el pago de primas y asegurar la continuidad operativa de las aseguradoras en las",
+      "regulator": "SBS Perú",
+      "country": "PE",
+      "type": "News",
+      "feed_url": "https://www.sbs.gob.pe/notadeprensa"
+    },
+    {
+      "id": "4470e1df-2fda-8107-9faf-c739d15286ba",
+      "title": "Superfinanciera divulga las tarifas máximas del SOAT para 2027",
+      "url": "https://www.superfinanciera.gov.co/10116377",
+      "published": "2026-12-30",
+      "summary": "",
+      "regulator": "SuperFin",
+      "country": "CO",
+      "type": "News",
+      "feed_url": "https://www.superfinanciera.gov.co/publicaciones/10102692/sala-de-prensacomunicados-de-prensa-comunicados-de-prensa-10102692/"
+    },
     {
       "id": "4470e1df-2fda-8145-9285-c199e1c2fac8",
       "title": "SBS establece reglas para que los aportes por consumo se administren con transparencia y en beneficio de los afiliados",
