@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T21:39:59.901168+00:00",
-  "total_items": 312,
+  "generated_at": "2027-01-02T01:55:20.255326+00:00",
+  "total_items": 311,
   "items": [
     {
       "id": "4470e1df-2fda-81cc-a923-c36c0f35821d",
@@ -2663,17 +2663,6 @@
       "country": "EU",
       "type": "Publications",
       "feed_url": "https://www.eba.europa.eu/publications-and-media/publications"
-    },
-    {
-      "id": "4360e1df-2fda-8107-a648-f545ec7c758b",
-      "title": "From Factory Floors to the Care Economy: How ASSET Is Rethinking Skills for Jobs in Bangladesh",
-      "url": "https://www.worldbank.org/en/news/feature/2026/12/13/from-factory-floors-to-the-care-economy-how-asset-is-rethinking-skills-for-jobs-in",
-      "published": "2026-12-13",
-      "summary": "",
-      "regulator": "World Bank",
-      "country": "Global",
-      "type": "News",
-      "feed_url": "https://www.worldbank.org/ext/en/news"
     },
     {
       "id": "3e40e1df-2fda-8169-b639-e7f7f971ca99",
